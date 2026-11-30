@@ -1,0 +1,172 @@
+{
+ "ar": {
+  "hl": "ar",
+  "dir": "ar",
+  "lang": "ar"
+ },
+ "cs-CZ": {
+  "hl": "cs",
+  "dir": "cs",
+  "lang": "cs"
+ },
+ "de-DE": {
+  "hl": "de",
+  "dir": "de",
+  "lang": "de"
+ },
+ "en-IN": {
+  "hl": "en-IN",
+  "dir": "en-in",
+  "lang": "en-IN"
+ },
+ "en-US": {
+  "hl": "en",
+  "dir": "en",
+  "lang": "en"
+ },
+ "es-419": {
+  "hl": "es-419",
+  "dir": "es-419",
+  "lang": "es-419"
+ },
+ "es-ES": {
+  "hl": "es",
+  "dir": "es",
+  "lang": "es"
+ },
+ "fil": {
+  "hl": "fil",
+  "dir": "fil",
+  "lang": "fil"
+ },
+ "fr-FR": {
+  "hl": "fr",
+  "dir": "fr",
+  "lang": "fr"
+ },
+ "hi-IN": {
+  "hl": "hi",
+  "dir": "hi",
+  "lang": "hi"
+ },
+ "id": {
+  "hl": "id",
+  "dir": "id",
+  "lang": "id"
+ },
+ "it-IT": {
+  "hl": "it",
+  "dir": "it",
+  "lang": "it"
+ },
+ "ja-JP": {
+  "hl": "ja",
+  "dir": "ja",
+  "lang": "ja"
+ },
+ "ko-KR": {
+  "hl": "ko",
+  "dir": "ko",
+  "lang": "ko"
+ },
+ "ml-IN": {
+  "hl": "ml",
+  "dir": "ml",
+  "lang": "ml"
+ },
+ "ms": {
+  "hl": "ms",
+  "dir": "ms",
+  "lang": "ms"
+ },
+ "ms-MY": {
+  "hl": "ms",
+  "dir": "ms",
+  "lang": "ms"
+ },
+ "my-MM": {
+  "hl": "my",
+  "dir": "my",
+  "lang": "my"
+ },
+ "nl-NL": {
+  "hl": "nl",
+  "dir": "nl",
+  "lang": "nl"
+ },
+ "pl-PL": {
+  "hl": "pl",
+  "dir": "pl",
+  "lang": "pl"
+ },
+ "pt-BR": {
+  "hl": "pt-BR",
+  "dir": "pt-br",
+  "lang": "pt-BR"
+ },
+ "pt-PT": {
+  "hl": "pt-PT",
+  "dir": "pt-pt",
+  "lang": "pt-PT"
+ },
+ "ro": {
+  "hl": "ro",
+  "dir": "ro",
+  "lang": "ro"
+ },
+ "ru-RU": {
+  "hl": "ru",
+  "dir": "ru",
+  "lang": "ru"
+ },
+ "sw": {
+  "hl": "sw",
+  "dir": "sw",
+  "lang": "sw"
+ },
+ "ta-IN": {
+  "hl": "ta",
+  "dir": "ta",
+  "lang": "ta"
+ },
+ "te-IN": {
+  "hl": "te",
+  "dir": "te",
+  "lang": "te"
+ },
+ "th": {
+  "hl": "th",
+  "dir": "th",
+  "lang": "th"
+ },
+ "tr-TR": {
+  "hl": "tr",
+  "dir": "tr",
+  "lang": "tr"
+ },
+ "uk": {
+  "hl": "uk",
+  "dir": "uk",
+  "lang": "uk"
+ },
+ "vi": {
+  "hl": "vi",
+  "dir": "vi",
+  "lang": "vi"
+ },
+ "zh-CN": {
+  "hl": "zh-CN",
+  "dir": "zh-cn",
+  "lang": "zh-CN"
+ },
+ "zh-HK": {
+  "hl": "zh-HK",
+  "dir": "zh-hk",
+  "lang": "zh-HK"
+ },
+ "zh-TW": {
+  "hl": "zh-TW",
+  "dir": "zh-tw",
+  "lang": "zh-TW"
+ }
+}

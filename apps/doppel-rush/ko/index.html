@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>도플갱어 추리 게임 - 가짜 학생 찾기 | Lail Studio</title>
+  <meta name="description" content="학생증·명부·출결·내선전화를 대조해 학생으로 위장한 도플갱어를 찾아내세요. 5일간 학교를 지키는 관찰력 추리 게임!">
+  <link rel="canonical" href="https://lailstudio.lailmoa.com/apps/doppel-rush/ko/">
+  <link rel="alternate" hreflang="ko" href="https://lailstudio.lailmoa.com/apps/doppel-rush/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://lailstudio.lailmoa.com/apps/doppel-rush/ko/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lail Studio">
+  <meta property="og:title" content="도플갱어 추리 게임 - 가짜 학생 찾기">
+  <meta property="og:description" content="학생증·명부·출결·내선전화를 대조해 학생으로 위장한 도플갱어를 찾아내세요. 5일간 학교를 지키는 관찰력 추리 게임!">
+  <meta property="og:url" content="https://lailstudio.lailmoa.com/apps/doppel-rush/ko/">
+  <meta property="og:image" content="https://lailstudio.lailmoa.com/assets/apps/doppel-rush/feature.jpg">
+  <link rel="icon" href="/assets/apps/doppel-rush/icon-448f6efc.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "도플갱어 추리 게임 - 가짜 학생 찾기",
+  "description": "학생증·명부·출결·내선전화를 대조해 학생으로 위장한 도플갱어를 찾아내세요. 5일간 학교를 지키는 관찰력 추리 게임!",
+  "operatingSystem": "Android",
+  "inLanguage": "ko",
+  "url": "https://lailstudio.lailmoa.com/apps/doppel-rush/ko/",
+  "image": "https://lailstudio.lailmoa.com/assets/apps/doppel-rush/icon-448f6efc.webp",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.lailstudio.dopplerush&hl=ko",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lail Studio",
+    "url": "https://lailstudio.lailmoa.com/"
+  },
+  "applicationCategory": "GameApplication",
+  "screenshot": [
+    "https://lailstudio.lailmoa.com/assets/apps/doppel-rush/shot-64537a09.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/doppel-rush/shot-e225a677.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/doppel-rush/shot-b8c72698.jpg"
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #f7faff; --surface: #ffffff; --navy: #12275a; --blue: #2f8cff;
+      --text: #15264a; --muted: #71809b; --line: #e4ebf5; --max: 1080px;
+      --shadow: 0 12px 35px rgba(30, 63, 113, 0.08), 0 2px 8px rgba(30, 63, 113, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text); line-height: 1.7;
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
+    .header { background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--line); }
+    .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; }
+    .brand img { width: 125px; height: 56px; object-fit: contain; object-position: left center; }
+    .header nav { display: flex; gap: 20px; font-size: 14px; font-weight: 700; color: #32466d; }
+    .header nav a:hover { color: var(--blue); }
+    .hero { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: center; padding-block: 48px 32px; }
+    .hero .icon { width: 120px; height: 120px; border-radius: 26px; box-shadow: var(--shadow); background: #fff; }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -0.03em; color: var(--navy); }
+    .short { margin: 0 0 16px; font-size: 17px; color: #40577e; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: var(--muted); }
+    .play {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+      background: var(--navy); color: #fff; font-weight: 800; font-size: 15px;
+    }
+    .play:hover { background: var(--blue); }
+    .feature-img { width: 100%; height: auto; aspect-ratio: 1024 / 500; object-fit: cover; border-radius: 24px; box-shadow: var(--shadow); background: #edf3fb; }
+    section { padding-block: 28px; }
+    h2 { margin: 0 0 16px; font-size: 22px; color: var(--navy); letter-spacing: -0.02em; }
+    .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+    .shots img {
+      flex: 0 0 auto; width: 220px; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+      border-radius: 16px; border: 1px solid var(--line); background: #fff; scroll-snap-align: start;
+    }
+    .about { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; box-shadow: var(--shadow); }
+    .about h3 { margin: 22px 0 6px; font-size: 17px; color: var(--navy); }
+    .about p { margin: 0 0 12px; color: #2e4470; overflow-wrap: anywhere; }
+    .langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+    .langs a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+    .langs a[aria-current="page"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+    footer { margin-top: 40px; background: #fff; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-block: 28px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-weight: 700; color: #516380; }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 28px); }
+      .hero { grid-template-columns: 1fr; gap: 18px; padding-top: 32px; }
+      .hero .icon { width: 88px; height: 88px; border-radius: 20px; }
+      .shots img { width: 160px; }
+      .about { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 이 파일은 _build/build_pages.py 로 생성됩니다. 직접 고치지 말고 생성기를 수정하세요. -->
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Lail Studio"><img src="/assets/logo.png" alt="Lail Studio" width="125" height="56"></a>
+      <nav>
+        <a href="/#works">전체 앱 보기</a>
+        <a href="mailto:lailstudio.app@gmail.com">문의</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <img class="icon" src="/assets/apps/doppel-rush/icon-448f6efc.webp" alt="도플갱어 추리 게임 - 가짜 학생 찾기" width="120" height="120">
+      <div>
+        <h1>도플갱어 추리 게임 - 가짜 학생 찾기</h1>
+        <p class="short">학생증·명부·출결·내선전화를 대조해 학생으로 위장한 도플갱어를 찾아내세요. 5일간 학교를 지키는 관찰력 추리 게임!</p>
+        <div class="meta">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.lailstudio.dopplerush&hl=ko" rel="noopener">▶ Google Play에서 받기</a>
+          
+          <span>Lail Studio · Android</span>
+        </div>
+      </div>
+    </div>
+    <img class="feature-img" src="/assets/apps/doppel-rush/feature.jpg" alt="도플갱어 추리 게임 - 가짜 학생 찾기" width="1024" height="500">
+    <section aria-labelledby="shots">
+      <h2 id="shots">스크린샷</h2>
+      <div class="shots">
+          <img src="/assets/apps/doppel-rush/shot-64537a09.jpg" alt="도플갱어 추리 게임 - 가짜 학생 찾기 — 스크린샷 1" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/doppel-rush/shot-e225a677.jpg" alt="도플갱어 추리 게임 - 가짜 학생 찾기 — 스크린샷 2" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/doppel-rush/shot-b8c72698.jpg" alt="도플갱어 추리 게임 - 가짜 학생 찾기 — 스크린샷 3" width="540" height="960" loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section aria-labelledby="about">
+      <h2 id="about">앱 소개</h2>
+      <div class="about">
+        <p>학교에 도플갱어가 숨어들었다.</p>
+        <p>학생의 모습을 완벽하게 흉내 낸 도플갱어들.<br>당신은 학교 경비원이 되어 매일 찾아오는 학생들의 정체를 확인해야 합니다.</p>
+        <p>눈앞의 학생은 정말 인간일까요?<br>아니면 학생의 모습을 훔친 도플갱어일까요?</p>
+        <p>겉모습만 보고 판단하지 마세요.<br>작은 이상함 하나가 정체를 밝혀낼 결정적인 단서가 될 수 있습니다.</p>
+        <h3>수상한 점을 찾아라</h3>
+        <p>얼굴과 외형을 자세히 관찰하세요.<br>학생증의 정보가 맞는지, 학교 명부에는 실제로 존재하는 학생인지 확인하세요.</p>
+        <p>필요하다면 출결 기록을 살펴보고 내선전화로 직접 확인할 수도 있습니다.</p>
+        <p>모든 정보가 일치하는 것처럼 보여도 방심하지 마세요.<br>도플갱어는 생각보다 훨씬 교묘합니다.</p>
+        <h3>통과시킬 것인가, 격리할 것인가</h3>
+        <p>판단은 당신의 몫입니다.</p>
+        <p>정상 학생이라 생각한다면 통과.<br>도플갱어라고 판단한다면 격리.</p>
+        <p>하지만 잘못된 판단에는 결과가 따릅니다.</p>
+        <p>정상 학생을 의심해 격리할 수도 있고,<br>도플갱어를 학교 안으로 들여보낼 수도 있습니다.</p>
+        <p>확신이 없다면 다시 확인하세요.<br>이미 내린 결정은 되돌릴 수 없습니다.</p>
+        <h3>기록을 믿을 것인가, 눈앞의 학생을 믿을 것인가</h3>
+        <p>학생증, 학교 명부, 출결 기록, 내선전화.<br>여러 단서를 비교하면서 거짓말과 이상한 점을 찾아내세요.</p>
+        <p>이름이 이상한가?<br>사진이 미묘하게 다른가?<br>기록과 말이 맞지 않는가?<br>아니면… 얼굴 어딘가가 인간과 다른가?</p>
+        <p>관찰력이 곧 가장 강력한 무기입니다.</p>
+        <h3>월요일부터 금요일까지, 5일간의 경비 근무</h3>
+        <p>하루에 7명의 학생이 교문 앞에 찾아오고, 그중 몇 명은 도플갱어입니다.<br>처음 근무하는 주에는 첫 3일 동안 단서를 하나씩 익히고, 그다음부터는 모든 종류의 단서가 섞여 나옵니다.</p>
+        <p>5일 동안 내린 선택과 실수는 모두 근무 결과로 이어집니다.</p>
+        <p>그리고 금요일 근무가 끝났을 때,<br>당신이 어떤 경비원이었는지 알게 될 것입니다.</p>
+        <h3>5가지 엔딩과 경비원 업적</h3>
+        <p>완벽한 방어부터 방어 실패, 과잉 격리까지.<br>당신의 판단에 따라 일주일의 결말이 달라집니다.</p>
+        <p>외형·학생증·명부·출결·전화 감별사, 도플 사냥꾼, 매의 눈 등<br>12개의 업적에 도전하며 베테랑 경비원이 되어 보세요.<br>업적을 달성할 때마다 퍼즐 조각이 열리고, 근무 기록에서 지금까지의 엔딩과 통계를 확인할 수 있습니다.<br>진행 중인 근무는 저장되어 언제든 이어서 할 수 있습니다.</p>
+        <h3>이런 게임을 좋아한다면</h3>
+        <p>• 작은 차이를 발견하는 관찰력 게임<br>• 단서를 비교하며 정답을 찾는 추리 게임<br>• 숨어든 도플갱어를 가려내는 도플갱어 찾기 게임<br>• 정체를 확인하고 출입을 판단하는 경비원 게임<br>• 선택에 따라 결과가 달라지는 미스터리 게임</p>
+        <p>평범해 보인다고 믿지 마세요.<br>말이 자연스럽다고 믿지 마세요.<br>기록과 일치한다고 방심하지 마세요.</p>
+        <p>오늘도 누군가는 학교 안으로 들어오려고 합니다.</p>
+        <p>당신은 도플갱어를 찾아낼 수 있습니까?</p>
+        <p>※ 게임 속 모든 텍스트는 한국어로만 제공됩니다.</p>
+      </div>
+    </section>
+    <section aria-labelledby="language">
+      <h2 id="language">언어</h2>
+      <ul class="langs">
+          <li><a href="/apps/doppel-rush/ko/" hreflang="ko" lang="ko" aria-current="page">한국어</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div>© 2026 Lail Studio</div>
+      <nav>
+        <a href="/#works">전체 앱 보기</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="mailto:lailstudio.app@gmail.com">문의</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

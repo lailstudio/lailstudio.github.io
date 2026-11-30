@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gravador contínuo: dia a dia | Lail Studio</title>
+  <meta name="description" content="Deixe ligado e grave o dia todo. Registre seu dia e ache momentos pelo horário.">
+  <link rel="canonical" href="https://lailstudio.lailmoa.com/apps/day-recorder/pt-br/">
+  <link rel="alternate" hreflang="ko" href="https://lailstudio.lailmoa.com/apps/day-recorder/ko/">
+  <link rel="alternate" hreflang="en" href="https://lailstudio.lailmoa.com/apps/day-recorder/en/">
+  <link rel="alternate" hreflang="de" href="https://lailstudio.lailmoa.com/apps/day-recorder/de/">
+  <link rel="alternate" hreflang="es-419" href="https://lailstudio.lailmoa.com/apps/day-recorder/es-419/">
+  <link rel="alternate" hreflang="fr" href="https://lailstudio.lailmoa.com/apps/day-recorder/fr/">
+  <link rel="alternate" hreflang="hi" href="https://lailstudio.lailmoa.com/apps/day-recorder/hi/">
+  <link rel="alternate" hreflang="id" href="https://lailstudio.lailmoa.com/apps/day-recorder/id/">
+  <link rel="alternate" hreflang="ja" href="https://lailstudio.lailmoa.com/apps/day-recorder/ja/">
+  <link rel="alternate" hreflang="pt-BR" href="https://lailstudio.lailmoa.com/apps/day-recorder/pt-br/">
+  <link rel="alternate" hreflang="th" href="https://lailstudio.lailmoa.com/apps/day-recorder/th/">
+  <link rel="alternate" hreflang="vi" href="https://lailstudio.lailmoa.com/apps/day-recorder/vi/">
+  <link rel="alternate" hreflang="zh-TW" href="https://lailstudio.lailmoa.com/apps/day-recorder/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://lailstudio.lailmoa.com/apps/day-recorder/ko/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lail Studio">
+  <meta property="og:title" content="Gravador contínuo: dia a dia">
+  <meta property="og:description" content="Deixe ligado e grave o dia todo. Registre seu dia e ache momentos pelo horário.">
+  <meta property="og:url" content="https://lailstudio.lailmoa.com/apps/day-recorder/pt-br/">
+  <meta property="og:image" content="https://lailstudio.lailmoa.com/assets/apps/day-recorder/feature.jpg">
+  <link rel="icon" href="/assets/apps/day-recorder/icon-5055ea25.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Gravador contínuo: dia a dia",
+  "description": "Deixe ligado e grave o dia todo. Registre seu dia e ache momentos pelo horário.",
+  "operatingSystem": "Android",
+  "inLanguage": "pt-BR",
+  "url": "https://lailstudio.lailmoa.com/apps/day-recorder/pt-br/",
+  "image": "https://lailstudio.lailmoa.com/assets/apps/day-recorder/icon-5055ea25.webp",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.lailstudio.dayrecorder&hl=pt-BR",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lail Studio",
+    "url": "https://lailstudio.lailmoa.com/"
+  },
+  "applicationCategory": "UtilitiesApplication",
+  "screenshot": [
+    "https://lailstudio.lailmoa.com/assets/apps/day-recorder/shot-3b86f457.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/day-recorder/shot-1f865d98.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/day-recorder/shot-c594a3f3.jpg"
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #f7faff; --surface: #ffffff; --navy: #12275a; --blue: #2f8cff;
+      --text: #15264a; --muted: #71809b; --line: #e4ebf5; --max: 1080px;
+      --shadow: 0 12px 35px rgba(30, 63, 113, 0.08), 0 2px 8px rgba(30, 63, 113, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text); line-height: 1.7;
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
+    .header { background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--line); }
+    .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; }
+    .brand img { width: 125px; height: 56px; object-fit: contain; object-position: left center; }
+    .header nav { display: flex; gap: 20px; font-size: 14px; font-weight: 700; color: #32466d; }
+    .header nav a:hover { color: var(--blue); }
+    .hero { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: center; padding-block: 48px 32px; }
+    .hero .icon { width: 120px; height: 120px; border-radius: 26px; box-shadow: var(--shadow); background: #fff; }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -0.03em; color: var(--navy); }
+    .short { margin: 0 0 16px; font-size: 17px; color: #40577e; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: var(--muted); }
+    .play {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+      background: var(--navy); color: #fff; font-weight: 800; font-size: 15px;
+    }
+    .play:hover { background: var(--blue); }
+    .feature-img { width: 100%; height: auto; aspect-ratio: 1024 / 500; object-fit: cover; border-radius: 24px; box-shadow: var(--shadow); background: #edf3fb; }
+    section { padding-block: 28px; }
+    h2 { margin: 0 0 16px; font-size: 22px; color: var(--navy); letter-spacing: -0.02em; }
+    .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+    .shots img {
+      flex: 0 0 auto; width: 220px; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+      border-radius: 16px; border: 1px solid var(--line); background: #fff; scroll-snap-align: start;
+    }
+    .about { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; box-shadow: var(--shadow); }
+    .about h3 { margin: 22px 0 6px; font-size: 17px; color: var(--navy); }
+    .about p { margin: 0 0 12px; color: #2e4470; overflow-wrap: anywhere; }
+    .langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+    .langs a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+    .langs a[aria-current="page"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+    footer { margin-top: 40px; background: #fff; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-block: 28px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-weight: 700; color: #516380; }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 28px); }
+      .hero { grid-template-columns: 1fr; gap: 18px; padding-top: 32px; }
+      .hero .icon { width: 88px; height: 88px; border-radius: 20px; }
+      .shots img { width: 160px; }
+      .about { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 이 파일은 _build/build_pages.py 로 생성됩니다. 직접 고치지 말고 생성기를 수정하세요. -->
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Lail Studio"><img src="/assets/logo.png" alt="Lail Studio" width="125" height="56"></a>
+      <nav>
+        <a href="/#works">Todos os apps</a>
+        <a href="mailto:lailstudio.app@gmail.com">Contato</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <img class="icon" src="/assets/apps/day-recorder/icon-5055ea25.webp" alt="Gravador contínuo: dia a dia" width="120" height="120">
+      <div>
+        <h1>Gravador contínuo: dia a dia</h1>
+        <p class="short">Deixe ligado e grave o dia todo. Registre seu dia e ache momentos pelo horário.</p>
+        <div class="meta">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.lailstudio.dayrecorder&hl=pt-BR" rel="noopener">▶ Disponível no Google Play</a>
+          
+          <span>Lail Studio · Android</span>
+        </div>
+      </div>
+    </div>
+    <img class="feature-img" src="/assets/apps/day-recorder/feature.jpg" alt="Gravador contínuo: dia a dia" width="1024" height="500">
+    <section aria-labelledby="shots">
+      <h2 id="shots">Capturas de tela</h2>
+      <div class="shots">
+          <img src="/assets/apps/day-recorder/shot-3b86f457.jpg" alt="Gravador contínuo: dia a dia — Capturas de tela 1" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/day-recorder/shot-1f865d98.jpg" alt="Gravador contínuo: dia a dia — Capturas de tela 2" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/day-recorder/shot-c594a3f3.jpg" alt="Gravador contínuo: dia a dia — Capturas de tela 3" width="540" height="960" loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section aria-labelledby="about">
+      <h2 id="about">Sobre este app</h2>
+      <div class="about">
+        <p>Grave o seu dia. Ouça de novo os momentos que importam.</p>
+        <p>Quer gravar seu dia continuamente, de reuniões, palestras e aulas até o dia a dia?</p>
+        <p>O DayRecorder é um gravador de voz contínuo para registrar o seu dia a dia. Ligue uma vez e ele continua gravando mesmo com a tela desligada ou enquanto você usa outros apps.</p>
+        <p>Não precisa ouvir um dia inteiro de áudio desde o começo. Encontre o momento que precisa pelo calendário e pela linha do tempo diária e reproduza na hora.</p>
+        <p>GRAVAÇÃO CONTÍNUA QUE NÃO PARA<br>• Grave áudio continuamente por horas<br>• Continue gravando com a tela desligada<br>• Continue gravando enquanto usa outros apps<br>• Se outro app ou uma ligação estiver usando o microfone, esse período não pode ser gravado e fica marcado na linha do tempo<br>• Pause e retome as gravações<br>• Defina lembretes para retomar a gravação<br>• Veja quando a gravação foi pausada ou interrompida</p>
+        <p>Ideal para registrar o dia a dia e também para reuniões, palestras, aulas e estudos.</p>
+        <p>ENCONTRE QUALQUER MOMENTO POR DATA E HORA<br>Chega de procurar em horas de gravação.<br>• Veja as gravações por data em um calendário<br>• Confira o histórico em uma linha do tempo diária<br>• Toque em um horário para começar a tocar dali<br>• Marque os momentos importantes<br>• Pule as partes silenciosas com &quot;Próximo som&quot;</p>
+        <p>Encontre e ouça de novo o que precisa sem ouvir tudo.</p>
+        <p>REPRODUÇÃO FÁCIL<br>• Velocidade: 1x, 1,5x e 2x<br>• Volte 10 segundos ou avance 30 segundos<br>• Pule 5 minutos para trás ou para frente<br>• Comece a tocar a partir do horário escolhido</p>
+        <p>Revise reuniões e aulas longas com mais rapidez.</p>
+        <p>SALVE E COMPARTILHE O QUE IMPORTA<br>Guarde os momentos que importam.<br>• Escolha início e fim para salvar um trecho de áudio<br>• Trechos salvos não são excluídos automaticamente<br>• Compartilhe gravações como arquivos de áudio M4A<br>• Organize os trechos importantes em um só lugar</p>
+        <p>GERENCIAMENTO INTELIGENTE DE ARMAZENAMENTO<br>Gravar por horas não precisa complicar o armazenamento.<br>• Cerca de 14 MB por hora de gravação<br>• Remove automaticamente as gravações mais antigas quando falta espaço<br>• Escolha o período de retenção: 7, 15, 30, 60 ou 90 dias<br>• Confira o uso de armazenamento e o histórico de exclusões<br>• Veja a capacidade de gravação restante estimada</p>
+        <p>Grave o dia todo, todos os dias, mantendo o armazenamento sob controle.</p>
+        <p>SUAS GRAVAÇÕES FICAM NO SEU CELULAR<br>• As gravações ficam no armazenamento privado do app no seu aparelho<br>• Não são enviadas para servidores externos<br>• Uma notificação é sempre exibida durante a gravação<br>• Não precisa de conta<br>• Desinstalar o app exclui as gravações salvas. Compartilhe os trechos importantes antes.</p>
+        <p>IDEAL PARA<br>• Quem precisa de um gravador de voz sempre ligado<br>• Quem quer registrar o próprio dia em áudio<br>• Estudantes que gravam palestras e aulas<br>• Profissionais que gravam reuniões<br>• Quem quer encontrar gravações por data e hora<br>• Quem quer guardar momentos de áudio importantes<br>• Quem busca gravar e gerenciar o armazenamento de forma simples</p>
+        <p>Capture os sons do seu dia e ouça de novo o que importa.<br>DayRecorder — gravação contínua, o diário de voz do seu dia a dia.</p>
+        <p>INFORMAÇÕES IMPORTANTES<br>• Requer Android 10 ou mais recente<br>• Não grava ligações telefônicas<br>• Contém anúncios<br>• Gravar conversas particulares de outras pessoas sem consentimento é ilegal em muitos lugares.<br>• Siga as leis aplicáveis e grave somente onde for permitido</p>
+      </div>
+    </section>
+    <section aria-labelledby="language">
+      <h2 id="language">Idioma</h2>
+      <ul class="langs">
+          <li><a href="/apps/day-recorder/ko/" hreflang="ko" lang="ko">한국어</a></li>
+          <li><a href="/apps/day-recorder/en/" hreflang="en" lang="en">English</a></li>
+          <li><a href="/apps/day-recorder/de/" hreflang="de" lang="de">Deutsch</a></li>
+          <li><a href="/apps/day-recorder/es-419/" hreflang="es-419" lang="es-419">Español (Latinoamérica)</a></li>
+          <li><a href="/apps/day-recorder/fr/" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="/apps/day-recorder/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+          <li><a href="/apps/day-recorder/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+          <li><a href="/apps/day-recorder/ja/" hreflang="ja" lang="ja">日本語</a></li>
+          <li><a href="/apps/day-recorder/pt-br/" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português (Brasil)</a></li>
+          <li><a href="/apps/day-recorder/th/" hreflang="th" lang="th">ไทย</a></li>
+          <li><a href="/apps/day-recorder/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+          <li><a href="/apps/day-recorder/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div>© 2026 Lail Studio</div>
+      <nav>
+        <a href="/#works">Todos os apps</a>
+        <a href="/privacy">Política de Privacidade</a>
+        <a href="mailto:lailstudio.app@gmail.com">Contato</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

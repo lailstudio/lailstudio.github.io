@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ボイスレコーダー - 常時録音・日常の音声記録 | Lail Studio</title>
+  <meta name="description" content="オンにしておけば一日中続く常時録音。日常の音を日付・時刻で記録し、すぐに探せます。">
+  <link rel="canonical" href="https://lailstudio.lailmoa.com/apps/day-recorder/ja/">
+  <link rel="alternate" hreflang="ko" href="https://lailstudio.lailmoa.com/apps/day-recorder/ko/">
+  <link rel="alternate" hreflang="en" href="https://lailstudio.lailmoa.com/apps/day-recorder/en/">
+  <link rel="alternate" hreflang="de" href="https://lailstudio.lailmoa.com/apps/day-recorder/de/">
+  <link rel="alternate" hreflang="es-419" href="https://lailstudio.lailmoa.com/apps/day-recorder/es-419/">
+  <link rel="alternate" hreflang="fr" href="https://lailstudio.lailmoa.com/apps/day-recorder/fr/">
+  <link rel="alternate" hreflang="hi" href="https://lailstudio.lailmoa.com/apps/day-recorder/hi/">
+  <link rel="alternate" hreflang="id" href="https://lailstudio.lailmoa.com/apps/day-recorder/id/">
+  <link rel="alternate" hreflang="ja" href="https://lailstudio.lailmoa.com/apps/day-recorder/ja/">
+  <link rel="alternate" hreflang="pt-BR" href="https://lailstudio.lailmoa.com/apps/day-recorder/pt-br/">
+  <link rel="alternate" hreflang="th" href="https://lailstudio.lailmoa.com/apps/day-recorder/th/">
+  <link rel="alternate" hreflang="vi" href="https://lailstudio.lailmoa.com/apps/day-recorder/vi/">
+  <link rel="alternate" hreflang="zh-TW" href="https://lailstudio.lailmoa.com/apps/day-recorder/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://lailstudio.lailmoa.com/apps/day-recorder/ko/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lail Studio">
+  <meta property="og:title" content="ボイスレコーダー - 常時録音・日常の音声記録">
+  <meta property="og:description" content="オンにしておけば一日中続く常時録音。日常の音を日付・時刻で記録し、すぐに探せます。">
+  <meta property="og:url" content="https://lailstudio.lailmoa.com/apps/day-recorder/ja/">
+  <meta property="og:image" content="https://lailstudio.lailmoa.com/assets/apps/day-recorder/feature.jpg">
+  <link rel="icon" href="/assets/apps/day-recorder/icon-5055ea25.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "ボイスレコーダー - 常時録音・日常の音声記録",
+  "description": "オンにしておけば一日中続く常時録音。日常の音を日付・時刻で記録し、すぐに探せます。",
+  "operatingSystem": "Android",
+  "inLanguage": "ja",
+  "url": "https://lailstudio.lailmoa.com/apps/day-recorder/ja/",
+  "image": "https://lailstudio.lailmoa.com/assets/apps/day-recorder/icon-5055ea25.webp",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.lailstudio.dayrecorder&hl=ja",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lail Studio",
+    "url": "https://lailstudio.lailmoa.com/"
+  },
+  "applicationCategory": "UtilitiesApplication",
+  "screenshot": [
+    "https://lailstudio.lailmoa.com/assets/apps/day-recorder/shot-3b86f457.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/day-recorder/shot-1f865d98.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/day-recorder/shot-c594a3f3.jpg"
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #f7faff; --surface: #ffffff; --navy: #12275a; --blue: #2f8cff;
+      --text: #15264a; --muted: #71809b; --line: #e4ebf5; --max: 1080px;
+      --shadow: 0 12px 35px rgba(30, 63, 113, 0.08), 0 2px 8px rgba(30, 63, 113, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text); line-height: 1.7;
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
+    .header { background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--line); }
+    .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; }
+    .brand img { width: 125px; height: 56px; object-fit: contain; object-position: left center; }
+    .header nav { display: flex; gap: 20px; font-size: 14px; font-weight: 700; color: #32466d; }
+    .header nav a:hover { color: var(--blue); }
+    .hero { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: center; padding-block: 48px 32px; }
+    .hero .icon { width: 120px; height: 120px; border-radius: 26px; box-shadow: var(--shadow); background: #fff; }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -0.03em; color: var(--navy); }
+    .short { margin: 0 0 16px; font-size: 17px; color: #40577e; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: var(--muted); }
+    .play {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+      background: var(--navy); color: #fff; font-weight: 800; font-size: 15px;
+    }
+    .play:hover { background: var(--blue); }
+    .feature-img { width: 100%; height: auto; aspect-ratio: 1024 / 500; object-fit: cover; border-radius: 24px; box-shadow: var(--shadow); background: #edf3fb; }
+    section { padding-block: 28px; }
+    h2 { margin: 0 0 16px; font-size: 22px; color: var(--navy); letter-spacing: -0.02em; }
+    .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+    .shots img {
+      flex: 0 0 auto; width: 220px; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+      border-radius: 16px; border: 1px solid var(--line); background: #fff; scroll-snap-align: start;
+    }
+    .about { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; box-shadow: var(--shadow); }
+    .about h3 { margin: 22px 0 6px; font-size: 17px; color: var(--navy); }
+    .about p { margin: 0 0 12px; color: #2e4470; overflow-wrap: anywhere; }
+    .langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+    .langs a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+    .langs a[aria-current="page"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+    footer { margin-top: 40px; background: #fff; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-block: 28px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-weight: 700; color: #516380; }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 28px); }
+      .hero { grid-template-columns: 1fr; gap: 18px; padding-top: 32px; }
+      .hero .icon { width: 88px; height: 88px; border-radius: 20px; }
+      .shots img { width: 160px; }
+      .about { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 이 파일은 _build/build_pages.py 로 생성됩니다. 직접 고치지 말고 생성기를 수정하세요. -->
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Lail Studio"><img src="/assets/logo.png" alt="Lail Studio" width="125" height="56"></a>
+      <nav>
+        <a href="/#works">すべてのアプリ</a>
+        <a href="mailto:lailstudio.app@gmail.com">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <img class="icon" src="/assets/apps/day-recorder/icon-5055ea25.webp" alt="ボイスレコーダー - 常時録音・日常の音声記録" width="120" height="120">
+      <div>
+        <h1>ボイスレコーダー - 常時録音・日常の音声記録</h1>
+        <p class="short">オンにしておけば一日中続く常時録音。日常の音を日付・時刻で記録し、すぐに探せます。</p>
+        <div class="meta">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.lailstudio.dayrecorder&hl=ja" rel="noopener">▶ Google Play で手に入れよう</a>
+          
+          <span>Lail Studio · Android</span>
+        </div>
+      </div>
+    </div>
+    <img class="feature-img" src="/assets/apps/day-recorder/feature.jpg" alt="ボイスレコーダー - 常時録音・日常の音声記録" width="1024" height="500">
+    <section aria-labelledby="shots">
+      <h2 id="shots">スクリーンショット</h2>
+      <div class="shots">
+          <img src="/assets/apps/day-recorder/shot-3b86f457.jpg" alt="ボイスレコーダー - 常時録音・日常の音声記録 — スクリーンショット 1" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/day-recorder/shot-1f865d98.jpg" alt="ボイスレコーダー - 常時録音・日常の音声記録 — スクリーンショット 2" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/day-recorder/shot-c594a3f3.jpg" alt="ボイスレコーダー - 常時録音・日常の音声記録 — スクリーンショット 3" width="540" height="960" loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section aria-labelledby="about">
+      <h2 id="about">アプリについて</h2>
+      <div class="about">
+        <p>一日を録音して、大事な場面だけを聞き返す。</p>
+        <p>会議、講義、授業から日常の音まで、一日をずっと記録したいときに。</p>
+        <p>DayRecorderは常時録音のための日常音声記録アプリです。一度オンにすれば、画面がオフでも、他のアプリを使っていても録音が続きます。</p>
+        <p>一日分の録音を最初から聞き直す必要はありません。カレンダーと1日のタイムラインで聞きたい場面を探して、すぐに再生できます。</p>
+        <p>オンにしておけば続く常時録音<br>• 何時間も連続で録音<br>• 画面がオフでも録音を継続<br>• 他のアプリを使っている間も録音を継続<br>• 他のアプリや通話がマイクを使っている間は録音できず、その時間はタイムラインに表示<br>• 一時停止と再開<br>• 再開リマインダーを設定<br>• 一時停止・中断した時間を確認</p>
+        <p>日常の記録はもちろん、会議、講義、授業、勉強の録音にも。</p>
+        <p>日付と時刻で探せる録音<br>長い録音の中を探し回る必要はありません。<br>• カレンダーで日付ごとの録音を確認<br>• 1日のタイムラインで録音履歴を表示<br>• 時刻をタップしてそこから再生<br>• 大事な場面をブックマーク<br>• 「次の音」で静かな部分をスキップ</p>
+        <p>すべてを聞かなくても、必要な場面だけを聞き返せます。</p>
+        <p>使いやすい再生<br>• 再生速度：1倍、1.5倍、2倍<br>• 10秒戻る・30秒進む<br>• 5分単位で前後に移動<br>• 選んだ時刻から再生</p>
+        <p>長い会議や講義も効率よく振り返れます。</p>
+        <p>大事な部分を保存・共有<br>大切な場面を残しておけます。<br>• 開始と終了を指定して区間を音声ファイルとして保存<br>• 保存した録音は自動削除されません<br>• M4A音声ファイルで共有<br>• 大事な録音を「保存済み」にまとめて管理</p>
+        <p>かんたんストレージ管理<br>長時間録音でも、ストレージ管理はかんたんに。<br>• 録音1時間あたり約14MB<br>• 空き容量が少なくなると古い録音から自動で整理<br>• 保持期間を選択：7、15、30、60、90日<br>• 使用量と削除履歴を確認<br>• 録音できる残り期間の目安を表示</p>
+        <p>毎日常時録音しても、ストレージを管理できます。</p>
+        <p>録音はスマートフォンの中だけに<br>• 録音は端末内のアプリ専用ストレージに保存<br>• 外部サーバーへはアップロードしません<br>• 録音中は常に通知が表示されます<br>• アカウント不要<br>• アプリを削除すると保存した録音も削除されます。大事な区間は削除前に共有してください。</p>
+        <p>こんな方におすすめ<br>• 常時録音できるレコーダーが必要な方<br>• 一日の出来事を音声で記録したい方<br>• 講義や授業を録音する学生<br>• 会議を録音するビジネスパーソン<br>• 録音を日付と時刻で探したい方<br>• 大事な音声を残しておきたい方<br>• 録音とストレージ管理をシンプルにしたい方</p>
+        <p>一日の音を記録して、大事な場面を聞き返しましょう。<br>DayRecorder — 毎日オンにしておく常時録音、日常の音声記録。</p>
+        <p>ご利用にあたって<br>• Android 10以降が必要です<br>• 通話の録音には対応していません<br>• 広告が含まれます<br>• 他人の私的な会話を同意なく録音することは、多くの国や地域で違法です。<br>• 関連する法律を守り、録音が認められている場所でのみ録音してください</p>
+      </div>
+    </section>
+    <section aria-labelledby="language">
+      <h2 id="language">言語</h2>
+      <ul class="langs">
+          <li><a href="/apps/day-recorder/ko/" hreflang="ko" lang="ko">한국어</a></li>
+          <li><a href="/apps/day-recorder/en/" hreflang="en" lang="en">English</a></li>
+          <li><a href="/apps/day-recorder/de/" hreflang="de" lang="de">Deutsch</a></li>
+          <li><a href="/apps/day-recorder/es-419/" hreflang="es-419" lang="es-419">Español (Latinoamérica)</a></li>
+          <li><a href="/apps/day-recorder/fr/" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="/apps/day-recorder/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+          <li><a href="/apps/day-recorder/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+          <li><a href="/apps/day-recorder/ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a></li>
+          <li><a href="/apps/day-recorder/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="/apps/day-recorder/th/" hreflang="th" lang="th">ไทย</a></li>
+          <li><a href="/apps/day-recorder/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+          <li><a href="/apps/day-recorder/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div>© 2026 Lail Studio</div>
+      <nav>
+        <a href="/#works">すべてのアプリ</a>
+        <a href="/privacy">プライバシーポリシー</a>
+        <a href="mailto:lailstudio.app@gmail.com">お問い合わせ</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

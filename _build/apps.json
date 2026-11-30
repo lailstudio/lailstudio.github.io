@@ -1,0 +1,397 @@
+{
+ "gugu-rush": {
+  "package": "com.lailstudio.gugurush",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "de-DE",
+   "es-419",
+   "fr-FR",
+   "id",
+   "ja-JP",
+   "pt-BR",
+   "tr-TR",
+   "vi"
+  ],
+  "released": true
+ },
+ "stock-tarot": {
+  "package": "com.lailstudio.tarot",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "de-DE",
+   "es-419",
+   "es-ES",
+   "fr-FR",
+   "id",
+   "ja-JP",
+   "pt-BR",
+   "zh-CN",
+   "zh-TW"
+  ],
+  "released": false
+ },
+ "currency-converter": {
+  "package": "com.lailstudio.exchange_calc",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "ar",
+   "de-DE",
+   "es-419",
+   "es-ES",
+   "fil",
+   "fr-FR",
+   "hi-IN",
+   "id",
+   "it-IT",
+   "ja-JP",
+   "pl-PL",
+   "pt-BR",
+   "pt-PT",
+   "ru-RU",
+   "th",
+   "tr-TR",
+   "vi",
+   "zh-CN",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "voca-lock": {
+  "package": "com.lailstudio.english_lock",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "cs-CZ",
+   "de-DE",
+   "es-ES",
+   "fr-FR",
+   "it-IT",
+   "ja-JP",
+   "pl-PL",
+   "pt-BR",
+   "ru-RU",
+   "th",
+   "tr-TR",
+   "zh-CN",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "bible-lock": {
+  "package": "com.lailstudio.bible_lock",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "ar",
+   "de-DE",
+   "es-419",
+   "es-ES",
+   "fil",
+   "fr-FR",
+   "hi-IN",
+   "id",
+   "it-IT",
+   "ja-JP",
+   "ml-IN",
+   "pl-PL",
+   "pt-BR",
+   "ro",
+   "ru-RU",
+   "sw",
+   "ta-IN",
+   "te-IN",
+   "uk"
+  ],
+  "released": true
+ },
+ "japanese-lock": {
+  "package": "com.lailstudio.japanese_lock",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "de-DE",
+   "es-419",
+   "es-ES",
+   "fr-FR",
+   "id",
+   "my-MM",
+   "pt-BR",
+   "th",
+   "vi",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "korean-lock": {
+  "package": "com.lailstudio.korean_lock",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "es-419",
+   "es-ES",
+   "id",
+   "ja-JP",
+   "my-MM",
+   "pt-BR",
+   "th",
+   "vi",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "day-recorder": {
+  "package": "com.lailstudio.dayrecorder",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "de-DE",
+   "es-419",
+   "fr-FR",
+   "hi-IN",
+   "id",
+   "ja-JP",
+   "pt-BR",
+   "th",
+   "vi",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "high-school-words": {
+  "package": "com.skyseer.high.wordrush",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "cs-CZ",
+   "de-DE",
+   "es-ES",
+   "fr-FR",
+   "it-IT",
+   "ja-JP",
+   "pl-PL",
+   "pt-BR",
+   "ru-RU",
+   "th",
+   "tr-TR",
+   "zh-CN",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "middle-school-words": {
+  "package": "com.skyseer.middle.wordrush",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "cs-CZ",
+   "de-DE",
+   "es-ES",
+   "fr-FR",
+   "it-IT",
+   "ja-JP",
+   "pl-PL",
+   "pt-BR",
+   "ru-RU",
+   "th",
+   "tr-TR",
+   "zh-CN",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "elementary-words": {
+  "package": "com.skyseer.elementary.wordrush",
+  "langs": [
+   "ko-KR"
+  ],
+  "released": true
+ },
+ "spelling-lock": {
+  "package": "com.lailstudio.kspell_lock",
+  "langs": [
+   "ko-KR"
+  ],
+  "released": true
+ },
+ "kiosk-practice": {
+  "package": "com.miri.miri_kiosk",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "es-419",
+   "ja-JP",
+   "vi",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "dday-camera": {
+  "package": "com.lailstudio.ddaycamera",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "de-DE",
+   "es-419",
+   "fr-FR",
+   "hi-IN",
+   "id",
+   "it-IT",
+   "ja-JP",
+   "pt-BR",
+   "th",
+   "tr-TR",
+   "vi",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "docpic": {
+  "package": "com.lailstudio.docpic",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "ar",
+   "de-DE",
+   "es-419",
+   "fil",
+   "fr-FR",
+   "hi-IN",
+   "id",
+   "it-IT",
+   "ja-JP",
+   "ms-MY",
+   "pt-BR",
+   "ru-RU",
+   "th",
+   "tr-TR",
+   "vi",
+   "zh-CN",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "time-rush": {
+  "package": "com.lailstudio.timerush",
+  "langs": [
+   "ko-KR",
+   "en-US"
+  ],
+  "released": true
+ },
+ "auto-redial": {
+  "package": "com.lailstudio.redial",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "ar",
+   "de-DE",
+   "en-IN",
+   "es-419",
+   "fr-FR",
+   "hi-IN",
+   "id",
+   "it-IT",
+   "ja-JP",
+   "pl-PL",
+   "pt-BR",
+   "ru-RU",
+   "th",
+   "vi",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "candy-match-merge": {
+  "package": "com.candymatchrush.candy_match_rush",
+  "langs": [
+   "en-US"
+  ],
+  "released": true
+ },
+ "ticket-ready": {
+  "package": "com.lailstudio.ticketingcatch",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "ar",
+   "de-DE",
+   "es-419",
+   "es-ES",
+   "fil",
+   "fr-FR",
+   "hi-IN",
+   "id",
+   "it-IT",
+   "ja-JP",
+   "ms",
+   "pt-BR",
+   "th",
+   "tr-TR",
+   "vi",
+   "zh-CN",
+   "zh-HK",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "work-log": {
+  "package": "com.lailstudio.worklog",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "de-DE",
+   "es-419",
+   "fr-FR",
+   "hi-IN",
+   "id",
+   "it-IT",
+   "ja-JP",
+   "nl-NL",
+   "pl-PL",
+   "pt-BR",
+   "th",
+   "tr-TR",
+   "vi",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "time-call": {
+  "package": "com.lailstudio.timecall",
+  "langs": [
+   "ko-KR",
+   "en-US",
+   "ar",
+   "de-DE",
+   "es-419",
+   "fr-FR",
+   "id",
+   "it-IT",
+   "ja-JP",
+   "pt-BR",
+   "ru-RU",
+   "th",
+   "tr-TR",
+   "vi",
+   "zh-TW"
+  ],
+  "released": true
+ },
+ "space-merge-defense": {
+  "package": "com.skyseer.tower_merge",
+  "langs": [
+   "en-US"
+  ],
+  "released": true
+ },
+ "doppel-rush": {
+  "package": "com.lailstudio.dopplerush",
+  "langs": [
+   "ko-KR"
+  ],
+  "released": true
+ }
+}

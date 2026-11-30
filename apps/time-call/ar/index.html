@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>جدولة المكالمات - TimeCall | Lail Studio</title>
+  <meta name="description" content="جدولة المكالمات والاتصال التلقائي في الوقت المحدد بدقة تصل إلى 0.1 ثانية">
+  <link rel="canonical" href="https://lailstudio.lailmoa.com/apps/time-call/ar/">
+  <link rel="alternate" hreflang="ko" href="https://lailstudio.lailmoa.com/apps/time-call/ko/">
+  <link rel="alternate" hreflang="en" href="https://lailstudio.lailmoa.com/apps/time-call/en/">
+  <link rel="alternate" hreflang="ar" href="https://lailstudio.lailmoa.com/apps/time-call/ar/">
+  <link rel="alternate" hreflang="de" href="https://lailstudio.lailmoa.com/apps/time-call/de/">
+  <link rel="alternate" hreflang="es-419" href="https://lailstudio.lailmoa.com/apps/time-call/es-419/">
+  <link rel="alternate" hreflang="fr" href="https://lailstudio.lailmoa.com/apps/time-call/fr/">
+  <link rel="alternate" hreflang="id" href="https://lailstudio.lailmoa.com/apps/time-call/id/">
+  <link rel="alternate" hreflang="it" href="https://lailstudio.lailmoa.com/apps/time-call/it/">
+  <link rel="alternate" hreflang="ja" href="https://lailstudio.lailmoa.com/apps/time-call/ja/">
+  <link rel="alternate" hreflang="pt-BR" href="https://lailstudio.lailmoa.com/apps/time-call/pt-br/">
+  <link rel="alternate" hreflang="ru" href="https://lailstudio.lailmoa.com/apps/time-call/ru/">
+  <link rel="alternate" hreflang="th" href="https://lailstudio.lailmoa.com/apps/time-call/th/">
+  <link rel="alternate" hreflang="tr" href="https://lailstudio.lailmoa.com/apps/time-call/tr/">
+  <link rel="alternate" hreflang="vi" href="https://lailstudio.lailmoa.com/apps/time-call/vi/">
+  <link rel="alternate" hreflang="zh-TW" href="https://lailstudio.lailmoa.com/apps/time-call/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://lailstudio.lailmoa.com/apps/time-call/ko/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lail Studio">
+  <meta property="og:title" content="جدولة المكالمات - TimeCall">
+  <meta property="og:description" content="جدولة المكالمات والاتصال التلقائي في الوقت المحدد بدقة تصل إلى 0.1 ثانية">
+  <meta property="og:url" content="https://lailstudio.lailmoa.com/apps/time-call/ar/">
+  <meta property="og:image" content="https://lailstudio.lailmoa.com/assets/apps/time-call/feature.jpg">
+  <link rel="icon" href="/assets/apps/time-call/icon-9493393c.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "جدولة المكالمات - TimeCall",
+  "description": "جدولة المكالمات والاتصال التلقائي في الوقت المحدد بدقة تصل إلى 0.1 ثانية",
+  "operatingSystem": "Android",
+  "inLanguage": "ar",
+  "url": "https://lailstudio.lailmoa.com/apps/time-call/ar/",
+  "image": "https://lailstudio.lailmoa.com/assets/apps/time-call/icon-9493393c.webp",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.lailstudio.timecall&hl=ar",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lail Studio",
+    "url": "https://lailstudio.lailmoa.com/"
+  },
+  "applicationCategory": "UtilitiesApplication",
+  "screenshot": [
+    "https://lailstudio.lailmoa.com/assets/apps/time-call/shot-e3cb926e.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/time-call/shot-aed0ba09.jpg"
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #f7faff; --surface: #ffffff; --navy: #12275a; --blue: #2f8cff;
+      --text: #15264a; --muted: #71809b; --line: #e4ebf5; --max: 1080px;
+      --shadow: 0 12px 35px rgba(30, 63, 113, 0.08), 0 2px 8px rgba(30, 63, 113, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text); line-height: 1.7;
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
+    .header { background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--line); }
+    .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; }
+    .brand img { width: 125px; height: 56px; object-fit: contain; object-position: left center; }
+    .header nav { display: flex; gap: 20px; font-size: 14px; font-weight: 700; color: #32466d; }
+    .header nav a:hover { color: var(--blue); }
+    .hero { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: center; padding-block: 48px 32px; }
+    .hero .icon { width: 120px; height: 120px; border-radius: 26px; box-shadow: var(--shadow); background: #fff; }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -0.03em; color: var(--navy); }
+    .short { margin: 0 0 16px; font-size: 17px; color: #40577e; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: var(--muted); }
+    .play {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+      background: var(--navy); color: #fff; font-weight: 800; font-size: 15px;
+    }
+    .play:hover { background: var(--blue); }
+    .feature-img { width: 100%; height: auto; aspect-ratio: 1024 / 500; object-fit: cover; border-radius: 24px; box-shadow: var(--shadow); background: #edf3fb; }
+    section { padding-block: 28px; }
+    h2 { margin: 0 0 16px; font-size: 22px; color: var(--navy); letter-spacing: -0.02em; }
+    .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+    .shots img {
+      flex: 0 0 auto; width: 220px; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+      border-radius: 16px; border: 1px solid var(--line); background: #fff; scroll-snap-align: start;
+    }
+    .about { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; box-shadow: var(--shadow); }
+    .about h3 { margin: 22px 0 6px; font-size: 17px; color: var(--navy); }
+    .about p { margin: 0 0 12px; color: #2e4470; overflow-wrap: anywhere; }
+    .langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+    .langs a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+    .langs a[aria-current="page"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+    footer { margin-top: 40px; background: #fff; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-block: 28px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-weight: 700; color: #516380; }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 28px); }
+      .hero { grid-template-columns: 1fr; gap: 18px; padding-top: 32px; }
+      .hero .icon { width: 88px; height: 88px; border-radius: 20px; }
+      .shots img { width: 160px; }
+      .about { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 이 파일은 _build/build_pages.py 로 생성됩니다. 직접 고치지 말고 생성기를 수정하세요. -->
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Lail Studio"><img src="/assets/logo.png" alt="Lail Studio" width="125" height="56"></a>
+      <nav>
+        <a href="/#works">جميع التطبيقات</a>
+        <a href="mailto:lailstudio.app@gmail.com">اتصل بنا</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <img class="icon" src="/assets/apps/time-call/icon-9493393c.webp" alt="جدولة المكالمات - TimeCall" width="120" height="120">
+      <div>
+        <h1>جدولة المكالمات - TimeCall</h1>
+        <p class="short">جدولة المكالمات والاتصال التلقائي في الوقت المحدد بدقة تصل إلى 0.1 ثانية</p>
+        <div class="meta">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.lailstudio.timecall&hl=ar" rel="noopener">▶ احصل عليه من Google Play</a>
+          
+          <span>Lail Studio · Android</span>
+        </div>
+      </div>
+    </div>
+    <img class="feature-img" src="/assets/apps/time-call/feature.jpg" alt="جدولة المكالمات - TimeCall" width="1024" height="500">
+    <section aria-labelledby="shots">
+      <h2 id="shots">لقطات الشاشة</h2>
+      <div class="shots">
+          <img src="/assets/apps/time-call/shot-e3cb926e.jpg" alt="جدولة المكالمات - TimeCall — لقطات الشاشة 1" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/time-call/shot-aed0ba09.jpg" alt="جدولة المكالمات - TimeCall — لقطات الشاشة 2" width="540" height="960" loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section aria-labelledby="about">
+      <h2 id="about">لمحة عن هذا التطبيق</h2>
+      <div class="about">
+        <p>جدولة المكالمات وإجراء المكالمات تلقائيًا في الوقت الذي تحدده مع TimeCall.</p>
+        <p>TimeCall هو تطبيق لجدولة المكالمات يتيح لك تحديد رقم الهاتف والتاريخ والوقت مسبقًا، ثم بدء المكالمة تلقائيًا في الموعد المحدد.</p>
+        <p>استخدم TimeCall عندما تحتاج إلى جدولة مكالمة هاتفية، أو إجراء اتصال تلقائي في وقت معين، أو الاستعداد لمكالمة مهمة مسبقًا.</p>
+        <h3>جدولة المكالمات حسب التاريخ والوقت</h3>
+        <p>حدد رقم الهاتف والتاريخ والوقت لإنشاء مكالمة مجدولة.<br>عند حلول الموعد المحدد، يبدأ TimeCall عملية الاتصال تلقائيًا.</p>
+        <p>يمكنك إعداد المكالمات مسبقًا وإدارة المكالمات المجدولة بسهولة من مكان واحد.</p>
+        <h3>ضبط دقيق لوقت الاتصال</h3>
+        <p>لا تقتصر جدولة المكالمات على الدقائق فقط.<br>يتيح لك TimeCall ضبط توقيت تنفيذ المكالمة بدقة تصل إلى 0.1 ثانية.</p>
+        <p>هذه الميزة مفيدة عندما تحتاج إلى بدء الاتصال التلقائي في وقت قريب قدر الإمكان من توقيت محدد.</p>
+        <h3>إعادة استخدام أرقام الهاتف الأخيرة</h3>
+        <p>يمكنك اختيار أرقام الهاتف المستخدمة مؤخرًا عند إنشاء مكالمة مجدولة جديدة.<br>يساعدك ذلك على جدولة المكالمات المتكررة بسرعة دون الحاجة إلى إدخال الرقم نفسه في كل مرة.</p>
+        <h3>عرض المكالمات المجدولة وسجل النشاط</h3>
+        <p>تحقق من حالة المكالمات المجدولة وراجع سجل تنفيذ المكالمات السابقة.<br>يمكنك معرفة المكالمات القادمة وإدارتها بسهولة.</p>
+        <h3>التحقق من الإعدادات المطلوبة للمكالمات المجدولة</h3>
+        <p>قد يتطلب Android بعض الأذونات وإعدادات النظام لتشغيل المكالمات المجدولة في الوقت المحدد.</p>
+        <p>يمكنك التحقق من حالة الإعدادات المطلوبة داخل TimeCall، بما في ذلك:</p>
+        <p>• إذن الهاتف<br>• المنبهات الدقيقة<br>• إعدادات تحسين البطارية<br>• الظهور فوق التطبيقات الأخرى</p>
+        <p>تساعدك هذه الإعدادات على تشغيل المكالمات المجدولة بشكل صحيح في الوقت الذي اخترته.</p>
+        <h3>دعم لغات متعددة</h3>
+        <p>يدعم TimeCall عدة لغات، ويتم عرض الوقت بنظام 24 ساعة في جميع اللغات المدعومة.</p>
+        <p>يمكنك استخدام TimeCall عندما تريد:</p>
+        <p>• جدولة مكالمة في تاريخ ووقت محددين<br>• إجراء اتصال تلقائي في الوقت المحدد<br>• إعداد مكالمة مهمة مسبقًا<br>• ضبط وقت بدء المكالمة بدقة أكبر<br>• جدولة المكالمات بسرعة باستخدام الأرقام الأخيرة<br>• إدارة المكالمات المجدولة وسجل المكالمات السابقة</p>
+        <p>حدد رقم الهاتف والتاريخ والوقت مسبقًا.<br>سيقوم TimeCall ببدء الاتصال في الموعد الذي قمت بجدولته.</p>
+        <p>※ قد تختلف الأذونات وإعدادات النظام المطلوبة حسب جهاز Android والشركة المصنعة.</p>
+      </div>
+    </section>
+    <section aria-labelledby="language">
+      <h2 id="language">اللغة</h2>
+      <ul class="langs">
+          <li><a href="/apps/time-call/ko/" hreflang="ko" lang="ko">한국어</a></li>
+          <li><a href="/apps/time-call/en/" hreflang="en" lang="en">English</a></li>
+          <li><a href="/apps/time-call/ar/" hreflang="ar" lang="ar" aria-current="page">العربية</a></li>
+          <li><a href="/apps/time-call/de/" hreflang="de" lang="de">Deutsch</a></li>
+          <li><a href="/apps/time-call/es-419/" hreflang="es-419" lang="es-419">Español (Latinoamérica)</a></li>
+          <li><a href="/apps/time-call/fr/" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="/apps/time-call/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+          <li><a href="/apps/time-call/it/" hreflang="it" lang="it">Italiano</a></li>
+          <li><a href="/apps/time-call/ja/" hreflang="ja" lang="ja">日本語</a></li>
+          <li><a href="/apps/time-call/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="/apps/time-call/ru/" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="/apps/time-call/th/" hreflang="th" lang="th">ไทย</a></li>
+          <li><a href="/apps/time-call/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+          <li><a href="/apps/time-call/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+          <li><a href="/apps/time-call/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div>© 2026 Lail Studio</div>
+      <nav>
+        <a href="/#works">جميع التطبيقات</a>
+        <a href="/privacy/timecall/">سياسة الخصوصية</a>
+        <a href="mailto:lailstudio.app@gmail.com">اتصل بنا</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

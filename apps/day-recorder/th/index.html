@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>อัดเสียงตลอดเวลา บันทึกทุกวัน | Lail Studio</title>
+  <meta name="description" content="เปิดไว้แล้วอัดเสียงได้ทั้งวัน บันทึกเสียงในชีวิตประจำวัน ค้นหาได้ตามวันและเวลา">
+  <link rel="canonical" href="https://lailstudio.lailmoa.com/apps/day-recorder/th/">
+  <link rel="alternate" hreflang="ko" href="https://lailstudio.lailmoa.com/apps/day-recorder/ko/">
+  <link rel="alternate" hreflang="en" href="https://lailstudio.lailmoa.com/apps/day-recorder/en/">
+  <link rel="alternate" hreflang="de" href="https://lailstudio.lailmoa.com/apps/day-recorder/de/">
+  <link rel="alternate" hreflang="es-419" href="https://lailstudio.lailmoa.com/apps/day-recorder/es-419/">
+  <link rel="alternate" hreflang="fr" href="https://lailstudio.lailmoa.com/apps/day-recorder/fr/">
+  <link rel="alternate" hreflang="hi" href="https://lailstudio.lailmoa.com/apps/day-recorder/hi/">
+  <link rel="alternate" hreflang="id" href="https://lailstudio.lailmoa.com/apps/day-recorder/id/">
+  <link rel="alternate" hreflang="ja" href="https://lailstudio.lailmoa.com/apps/day-recorder/ja/">
+  <link rel="alternate" hreflang="pt-BR" href="https://lailstudio.lailmoa.com/apps/day-recorder/pt-br/">
+  <link rel="alternate" hreflang="th" href="https://lailstudio.lailmoa.com/apps/day-recorder/th/">
+  <link rel="alternate" hreflang="vi" href="https://lailstudio.lailmoa.com/apps/day-recorder/vi/">
+  <link rel="alternate" hreflang="zh-TW" href="https://lailstudio.lailmoa.com/apps/day-recorder/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://lailstudio.lailmoa.com/apps/day-recorder/ko/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lail Studio">
+  <meta property="og:title" content="อัดเสียงตลอดเวลา บันทึกทุกวัน">
+  <meta property="og:description" content="เปิดไว้แล้วอัดเสียงได้ทั้งวัน บันทึกเสียงในชีวิตประจำวัน ค้นหาได้ตามวันและเวลา">
+  <meta property="og:url" content="https://lailstudio.lailmoa.com/apps/day-recorder/th/">
+  <meta property="og:image" content="https://lailstudio.lailmoa.com/assets/apps/day-recorder/feature.jpg">
+  <link rel="icon" href="/assets/apps/day-recorder/icon-5055ea25.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "อัดเสียงตลอดเวลา บันทึกทุกวัน",
+  "description": "เปิดไว้แล้วอัดเสียงได้ทั้งวัน บันทึกเสียงในชีวิตประจำวัน ค้นหาได้ตามวันและเวลา",
+  "operatingSystem": "Android",
+  "inLanguage": "th",
+  "url": "https://lailstudio.lailmoa.com/apps/day-recorder/th/",
+  "image": "https://lailstudio.lailmoa.com/assets/apps/day-recorder/icon-5055ea25.webp",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.lailstudio.dayrecorder&hl=th",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lail Studio",
+    "url": "https://lailstudio.lailmoa.com/"
+  },
+  "applicationCategory": "UtilitiesApplication",
+  "screenshot": [
+    "https://lailstudio.lailmoa.com/assets/apps/day-recorder/shot-3b86f457.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/day-recorder/shot-1f865d98.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/day-recorder/shot-c594a3f3.jpg"
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #f7faff; --surface: #ffffff; --navy: #12275a; --blue: #2f8cff;
+      --text: #15264a; --muted: #71809b; --line: #e4ebf5; --max: 1080px;
+      --shadow: 0 12px 35px rgba(30, 63, 113, 0.08), 0 2px 8px rgba(30, 63, 113, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text); line-height: 1.7;
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
+    .header { background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--line); }
+    .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; }
+    .brand img { width: 125px; height: 56px; object-fit: contain; object-position: left center; }
+    .header nav { display: flex; gap: 20px; font-size: 14px; font-weight: 700; color: #32466d; }
+    .header nav a:hover { color: var(--blue); }
+    .hero { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: center; padding-block: 48px 32px; }
+    .hero .icon { width: 120px; height: 120px; border-radius: 26px; box-shadow: var(--shadow); background: #fff; }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -0.03em; color: var(--navy); }
+    .short { margin: 0 0 16px; font-size: 17px; color: #40577e; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: var(--muted); }
+    .play {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+      background: var(--navy); color: #fff; font-weight: 800; font-size: 15px;
+    }
+    .play:hover { background: var(--blue); }
+    .feature-img { width: 100%; height: auto; aspect-ratio: 1024 / 500; object-fit: cover; border-radius: 24px; box-shadow: var(--shadow); background: #edf3fb; }
+    section { padding-block: 28px; }
+    h2 { margin: 0 0 16px; font-size: 22px; color: var(--navy); letter-spacing: -0.02em; }
+    .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+    .shots img {
+      flex: 0 0 auto; width: 220px; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+      border-radius: 16px; border: 1px solid var(--line); background: #fff; scroll-snap-align: start;
+    }
+    .about { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; box-shadow: var(--shadow); }
+    .about h3 { margin: 22px 0 6px; font-size: 17px; color: var(--navy); }
+    .about p { margin: 0 0 12px; color: #2e4470; overflow-wrap: anywhere; }
+    .langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+    .langs a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+    .langs a[aria-current="page"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+    footer { margin-top: 40px; background: #fff; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-block: 28px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-weight: 700; color: #516380; }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 28px); }
+      .hero { grid-template-columns: 1fr; gap: 18px; padding-top: 32px; }
+      .hero .icon { width: 88px; height: 88px; border-radius: 20px; }
+      .shots img { width: 160px; }
+      .about { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 이 파일은 _build/build_pages.py 로 생성됩니다. 직접 고치지 말고 생성기를 수정하세요. -->
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Lail Studio"><img src="/assets/logo.png" alt="Lail Studio" width="125" height="56"></a>
+      <nav>
+        <a href="/#works">แอปทั้งหมด</a>
+        <a href="mailto:lailstudio.app@gmail.com">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <img class="icon" src="/assets/apps/day-recorder/icon-5055ea25.webp" alt="อัดเสียงตลอดเวลา บันทึกทุกวัน" width="120" height="120">
+      <div>
+        <h1>อัดเสียงตลอดเวลา บันทึกทุกวัน</h1>
+        <p class="short">เปิดไว้แล้วอัดเสียงได้ทั้งวัน บันทึกเสียงในชีวิตประจำวัน ค้นหาได้ตามวันและเวลา</p>
+        <div class="meta">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.lailstudio.dayrecorder&hl=th" rel="noopener">▶ ดาวน์โหลดจาก Google Play</a>
+          
+          <span>Lail Studio · Android</span>
+        </div>
+      </div>
+    </div>
+    <img class="feature-img" src="/assets/apps/day-recorder/feature.jpg" alt="อัดเสียงตลอดเวลา บันทึกทุกวัน" width="1024" height="500">
+    <section aria-labelledby="shots">
+      <h2 id="shots">ภาพหน้าจอ</h2>
+      <div class="shots">
+          <img src="/assets/apps/day-recorder/shot-3b86f457.jpg" alt="อัดเสียงตลอดเวลา บันทึกทุกวัน — ภาพหน้าจอ 1" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/day-recorder/shot-1f865d98.jpg" alt="อัดเสียงตลอดเวลา บันทึกทุกวัน — ภาพหน้าจอ 2" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/day-recorder/shot-c594a3f3.jpg" alt="อัดเสียงตลอดเวลา บันทึกทุกวัน — ภาพหน้าจอ 3" width="540" height="960" loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section aria-labelledby="about">
+      <h2 id="about">เกี่ยวกับแอปนี้</h2>
+      <div class="about">
+        <p>บันทึกเสียงทั้งวัน แล้วฟังซ้ำเฉพาะช่วงที่สำคัญ</p>
+        <p>อยากบันทึกเสียงตลอดทั้งวัน ตั้งแต่การประชุม การบรรยาย ชั้นเรียน ไปจนถึงชีวิตประจำวันใช่ไหม</p>
+        <p>DayRecorder คือแอปอัดเสียงตลอดเวลาสำหรับบันทึกชีวิตประจำวันด้วยเสียง เปิดเพียงครั้งเดียว แล้วการบันทึกจะดำเนินต่อแม้ปิดหน้าจอหรือขณะใช้แอปอื่น</p>
+        <p>ไม่ต้องฟังเสียงทั้งวันตั้งแต่ต้น ค้นหาช่วงที่ต้องการจากปฏิทินและไทม์ไลน์รายวัน แล้วเล่นได้ทันที</p>
+        <p>อัดเสียงตลอดเวลา เปิดไว้ก็บันทึกต่อเนื่อง<br>• อัดเสียงต่อเนื่องได้หลายชั่วโมง<br>• บันทึกต่อแม้ปิดหน้าจอ<br>• บันทึกต่อขณะใช้แอปอื่น<br>• หากแอปอื่นหรือการโทรกำลังใช้ไมโครโฟน ช่วงเวลานั้นจะบันทึกไม่ได้และจะแสดงไว้บนไทม์ไลน์<br>• หยุดชั่วคราวและบันทึกต่อ<br>• ตั้งการแจ้งเตือนให้กลับมาบันทึกต่อ<br>• ดูได้ว่าช่วงใดหยุดชั่วคราวหรือถูกขัดจังหวะ</p>
+        <p>เหมาะสำหรับบันทึกชีวิตประจำวัน รวมถึงการประชุม การบรรยาย ชั้นเรียน และการทบทวนบทเรียน</p>
+        <p>ค้นหาทุกช่วงเวลาตามวันและเวลา<br>เลิกไล่หาในไฟล์เสียงยาวหลายชั่วโมง<br>• ดูการบันทึกตามวันที่บนปฏิทิน<br>• ดูประวัติการบันทึกบนไทม์ไลน์รายวัน<br>• แตะเวลาที่ต้องการเพื่อเริ่มเล่นจากจุดนั้น<br>• บุ๊กมาร์กช่วงเวลาสำคัญ<br>• ข้ามช่วงเงียบด้วยฟีเจอร์ &quot;เสียงถัดไป&quot;</p>
+        <p>ค้นหาและฟังซ้ำเฉพาะช่วงที่ต้องการโดยไม่ต้องฟังทั้งหมด</p>
+        <p>เล่นเสียงสะดวก<br>• ความเร็วการเล่น 1x, 1.5x และ 2x<br>• ย้อนกลับ 10 วินาที หรือข้ามไป 30 วินาที<br>• ข้ามไปข้างหน้าหรือย้อนกลับครั้งละ 5 นาที<br>• เริ่มเล่นจากเวลาที่เลือก</p>
+        <p>ทบทวนการประชุมและการบรรยายที่ยาวได้รวดเร็วขึ้น</p>
+        <p>เก็บและแชร์ช่วงสำคัญ<br>เก็บช่วงเวลาที่มีความหมายไว้<br>• เลือกเวลาเริ่มและเวลาสิ้นสุดเพื่อเก็บเป็นคลิปเสียง<br>• คลิปที่เก็บไว้จะไม่ถูกลบอัตโนมัติ<br>• แชร์การบันทึกเป็นไฟล์เสียง M4A<br>• จัดการคลิปสำคัญไว้ในที่เดียว</p>
+        <p>จัดการพื้นที่จัดเก็บอย่างชาญฉลาด<br>อัดเสียงนานแค่ไหน การจัดการพื้นที่ก็ยังง่าย<br>• ใช้พื้นที่ประมาณ 14 MB ต่อการบันทึก 1 ชั่วโมง<br>• ลบการบันทึกที่เก่าที่สุดโดยอัตโนมัติเมื่อพื้นที่เหลือน้อย<br>• เลือกระยะเวลาเก็บ: 7, 15, 30, 60 หรือ 90 วัน<br>• ดูพื้นที่ที่ใช้และประวัติการลบ<br>• ดูระยะเวลาที่ยังบันทึกได้โดยประมาณ</p>
+        <p>อัดเสียงได้ทั้งวันทุกวันโดยยังควบคุมพื้นที่จัดเก็บได้</p>
+        <p>การบันทึกอยู่ในโทรศัพท์ของคุณเท่านั้น<br>• การบันทึกจัดเก็บในพื้นที่ส่วนตัวของแอปบนอุปกรณ์ของคุณ<br>• ไม่มีการอัปโหลดไปยังเซิร์ฟเวอร์ภายนอก<br>• แสดงการแจ้งเตือนเสมอขณะบันทึก<br>• ไม่ต้องใช้บัญชี<br>• การถอนการติดตั้งแอปจะลบการบันทึกที่เก็บไว้ โปรดแชร์คลิปสำคัญก่อนถอนการติดตั้ง</p>
+        <p>เหมาะสำหรับ<br>• ผู้ที่ต้องการแอปอัดเสียงตลอดเวลา<br>• ผู้ที่อยากบันทึกแต่ละวันไว้ด้วยเสียง<br>• นักเรียนนักศึกษาที่อัดเสียงการบรรยายและชั้นเรียน<br>• คนทำงานที่อัดเสียงการประชุม<br>• ผู้ที่ต้องการค้นหาการบันทึกตามวันและเวลา<br>• ผู้ที่ต้องการเก็บช่วงเสียงสำคัญไว้<br>• ผู้ที่ต้องการอัดเสียงและจัดการพื้นที่ได้ง่าย ๆ</p>
+        <p>เก็บเสียงในแต่ละวันไว้ แล้วฟังซ้ำเฉพาะสิ่งที่สำคัญ<br>DayRecorder — อัดเสียงตลอดเวลา บันทึกเสียงในชีวิตประจำวัน</p>
+        <p>ข้อมูลสำคัญ<br>• ต้องใช้ Android 10 ขึ้นไป<br>• ไม่รองรับการบันทึกเสียงการโทร<br>• มีโฆษณา<br>• การบันทึกบทสนทนาส่วนตัวของผู้อื่นโดยไม่ได้รับความยินยอมถือเป็นสิ่งผิดกฎหมายในหลายพื้นที่<br>• โปรดปฏิบัติตามกฎหมายที่เกี่ยวข้องและบันทึกเฉพาะในที่ที่อนุญาตเท่านั้น</p>
+      </div>
+    </section>
+    <section aria-labelledby="language">
+      <h2 id="language">ภาษา</h2>
+      <ul class="langs">
+          <li><a href="/apps/day-recorder/ko/" hreflang="ko" lang="ko">한국어</a></li>
+          <li><a href="/apps/day-recorder/en/" hreflang="en" lang="en">English</a></li>
+          <li><a href="/apps/day-recorder/de/" hreflang="de" lang="de">Deutsch</a></li>
+          <li><a href="/apps/day-recorder/es-419/" hreflang="es-419" lang="es-419">Español (Latinoamérica)</a></li>
+          <li><a href="/apps/day-recorder/fr/" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="/apps/day-recorder/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+          <li><a href="/apps/day-recorder/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+          <li><a href="/apps/day-recorder/ja/" hreflang="ja" lang="ja">日本語</a></li>
+          <li><a href="/apps/day-recorder/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="/apps/day-recorder/th/" hreflang="th" lang="th" aria-current="page">ไทย</a></li>
+          <li><a href="/apps/day-recorder/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+          <li><a href="/apps/day-recorder/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div>© 2026 Lail Studio</div>
+      <nav>
+        <a href="/#works">แอปทั้งหมด</a>
+        <a href="/privacy">นโยบายความเป็นส่วนตัว</a>
+        <a href="mailto:lailstudio.app@gmail.com">ติดต่อ</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

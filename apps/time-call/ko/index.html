@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>예약전화 - 원하는 날짜와 시간에 자동 전화 걸기 | Lail Studio</title>
+  <meta name="description" content="원하는 날짜와 시각에 자동으로 전화를 거는 예약전화 앱. 초 단위 예약과 발신 시점 0.1초 미세 조정까지">
+  <link rel="canonical" href="https://lailstudio.lailmoa.com/apps/time-call/ko/">
+  <link rel="alternate" hreflang="ko" href="https://lailstudio.lailmoa.com/apps/time-call/ko/">
+  <link rel="alternate" hreflang="en" href="https://lailstudio.lailmoa.com/apps/time-call/en/">
+  <link rel="alternate" hreflang="ar" href="https://lailstudio.lailmoa.com/apps/time-call/ar/">
+  <link rel="alternate" hreflang="de" href="https://lailstudio.lailmoa.com/apps/time-call/de/">
+  <link rel="alternate" hreflang="es-419" href="https://lailstudio.lailmoa.com/apps/time-call/es-419/">
+  <link rel="alternate" hreflang="fr" href="https://lailstudio.lailmoa.com/apps/time-call/fr/">
+  <link rel="alternate" hreflang="id" href="https://lailstudio.lailmoa.com/apps/time-call/id/">
+  <link rel="alternate" hreflang="it" href="https://lailstudio.lailmoa.com/apps/time-call/it/">
+  <link rel="alternate" hreflang="ja" href="https://lailstudio.lailmoa.com/apps/time-call/ja/">
+  <link rel="alternate" hreflang="pt-BR" href="https://lailstudio.lailmoa.com/apps/time-call/pt-br/">
+  <link rel="alternate" hreflang="ru" href="https://lailstudio.lailmoa.com/apps/time-call/ru/">
+  <link rel="alternate" hreflang="th" href="https://lailstudio.lailmoa.com/apps/time-call/th/">
+  <link rel="alternate" hreflang="tr" href="https://lailstudio.lailmoa.com/apps/time-call/tr/">
+  <link rel="alternate" hreflang="vi" href="https://lailstudio.lailmoa.com/apps/time-call/vi/">
+  <link rel="alternate" hreflang="zh-TW" href="https://lailstudio.lailmoa.com/apps/time-call/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://lailstudio.lailmoa.com/apps/time-call/ko/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lail Studio">
+  <meta property="og:title" content="예약전화 - 원하는 날짜와 시간에 자동 전화 걸기">
+  <meta property="og:description" content="원하는 날짜와 시각에 자동으로 전화를 거는 예약전화 앱. 초 단위 예약과 발신 시점 0.1초 미세 조정까지">
+  <meta property="og:url" content="https://lailstudio.lailmoa.com/apps/time-call/ko/">
+  <meta property="og:image" content="https://lailstudio.lailmoa.com/assets/apps/time-call/feature.jpg">
+  <link rel="icon" href="/assets/apps/time-call/icon-5bf527a8.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "예약전화 - 원하는 날짜와 시간에 자동 전화 걸기",
+  "description": "원하는 날짜와 시각에 자동으로 전화를 거는 예약전화 앱. 초 단위 예약과 발신 시점 0.1초 미세 조정까지",
+  "operatingSystem": "Android",
+  "inLanguage": "ko",
+  "url": "https://lailstudio.lailmoa.com/apps/time-call/ko/",
+  "image": "https://lailstudio.lailmoa.com/assets/apps/time-call/icon-5bf527a8.webp",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.lailstudio.timecall&hl=ko",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lail Studio",
+    "url": "https://lailstudio.lailmoa.com/"
+  },
+  "applicationCategory": "UtilitiesApplication",
+  "screenshot": [
+    "https://lailstudio.lailmoa.com/assets/apps/time-call/shot-5956a48e.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/time-call/shot-dab860c0.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/time-call/shot-df39f9a8.jpg"
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #f7faff; --surface: #ffffff; --navy: #12275a; --blue: #2f8cff;
+      --text: #15264a; --muted: #71809b; --line: #e4ebf5; --max: 1080px;
+      --shadow: 0 12px 35px rgba(30, 63, 113, 0.08), 0 2px 8px rgba(30, 63, 113, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text); line-height: 1.7;
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
+    .header { background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--line); }
+    .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; }
+    .brand img { width: 125px; height: 56px; object-fit: contain; object-position: left center; }
+    .header nav { display: flex; gap: 20px; font-size: 14px; font-weight: 700; color: #32466d; }
+    .header nav a:hover { color: var(--blue); }
+    .hero { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: center; padding-block: 48px 32px; }
+    .hero .icon { width: 120px; height: 120px; border-radius: 26px; box-shadow: var(--shadow); background: #fff; }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -0.03em; color: var(--navy); }
+    .short { margin: 0 0 16px; font-size: 17px; color: #40577e; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: var(--muted); }
+    .play {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+      background: var(--navy); color: #fff; font-weight: 800; font-size: 15px;
+    }
+    .play:hover { background: var(--blue); }
+    .feature-img { width: 100%; height: auto; aspect-ratio: 1024 / 500; object-fit: cover; border-radius: 24px; box-shadow: var(--shadow); background: #edf3fb; }
+    section { padding-block: 28px; }
+    h2 { margin: 0 0 16px; font-size: 22px; color: var(--navy); letter-spacing: -0.02em; }
+    .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+    .shots img {
+      flex: 0 0 auto; width: 220px; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+      border-radius: 16px; border: 1px solid var(--line); background: #fff; scroll-snap-align: start;
+    }
+    .about { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; box-shadow: var(--shadow); }
+    .about h3 { margin: 22px 0 6px; font-size: 17px; color: var(--navy); }
+    .about p { margin: 0 0 12px; color: #2e4470; overflow-wrap: anywhere; }
+    .langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+    .langs a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+    .langs a[aria-current="page"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+    footer { margin-top: 40px; background: #fff; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-block: 28px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-weight: 700; color: #516380; }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 28px); }
+      .hero { grid-template-columns: 1fr; gap: 18px; padding-top: 32px; }
+      .hero .icon { width: 88px; height: 88px; border-radius: 20px; }
+      .shots img { width: 160px; }
+      .about { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 이 파일은 _build/build_pages.py 로 생성됩니다. 직접 고치지 말고 생성기를 수정하세요. -->
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Lail Studio"><img src="/assets/logo.png" alt="Lail Studio" width="125" height="56"></a>
+      <nav>
+        <a href="/#works">전체 앱 보기</a>
+        <a href="mailto:lailstudio.app@gmail.com">문의</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <img class="icon" src="/assets/apps/time-call/icon-5bf527a8.webp" alt="예약전화 - 원하는 날짜와 시간에 자동 전화 걸기" width="120" height="120">
+      <div>
+        <h1>예약전화 - 원하는 날짜와 시간에 자동 전화 걸기</h1>
+        <p class="short">원하는 날짜와 시각에 자동으로 전화를 거는 예약전화 앱. 초 단위 예약과 발신 시점 0.1초 미세 조정까지</p>
+        <div class="meta">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.lailstudio.timecall&hl=ko" rel="noopener">▶ Google Play에서 받기</a>
+          
+          <span>Lail Studio · Android</span>
+        </div>
+      </div>
+    </div>
+    <img class="feature-img" src="/assets/apps/time-call/feature.jpg" alt="예약전화 - 원하는 날짜와 시간에 자동 전화 걸기" width="1024" height="500">
+    <section aria-labelledby="shots">
+      <h2 id="shots">스크린샷</h2>
+      <div class="shots">
+          <img src="/assets/apps/time-call/shot-5956a48e.jpg" alt="예약전화 - 원하는 날짜와 시간에 자동 전화 걸기 — 스크린샷 1" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/time-call/shot-dab860c0.jpg" alt="예약전화 - 원하는 날짜와 시간에 자동 전화 걸기 — 스크린샷 2" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/time-call/shot-df39f9a8.jpg" alt="예약전화 - 원하는 날짜와 시간에 자동 전화 걸기 — 스크린샷 3" width="540" height="960" loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section aria-labelledby="about">
+      <h2 id="about">앱 소개</h2>
+      <div class="about">
+        <p>원하는 날짜와 시간에 전화를 미리 예약하세요.</p>
+        <p>TimeCall은 지정한 날짜와 시각에 원하는 전화번호로 자동 발신하는 예약전화 앱입니다.<br>중요한 전화가 있다면 전화번호와 시간을 미리 등록해 두세요. 예약한 시각이 되면 자동으로 전화를 겁니다.</p>
+        <p>전화 예약이 필요하거나 정해진 시각에 맞춰 전화를 걸어야 할 때 TimeCall을 사용해 보세요.</p>
+        <h3>원하는 날짜와 시간에 예약전화</h3>
+        <p>전화번호와 날짜, 시각을 설정하면 예약한 시각에 자동으로 전화 발신을 실행합니다.<br>시·분뿐 아니라 초 단위까지 예약할 수 있습니다.</p>
+        <h3>발신 시점 미세 조정</h3>
+        <p>예약 시각보다 0.1초 ~ 0.9초 먼저 발신을 요청하도록 0.1초 단위로 조정할 수 있습니다.<br>정해진 시각에 맞춰 전화해야 하는 상황에서 활용해 보세요.</p>
+        <h3>연락처와 최근 번호로 빠르게 예약</h3>
+        <p>연락처에서 전화번호를 바로 선택하거나, 최근 사용한 번호를 다시 선택할 수 있습니다.<br>같은 번호로 다시 예약할 때 번호를 반복해서 입력할 필요가 없습니다.</p>
+        <h3>예약 수정과 발신 기록</h3>
+        <p>등록한 예약은 언제든 수정하거나 취소할 수 있습니다.<br>최근 발신 기록을 최대 20개까지 확인할 수 있어, 언제 어떤 전화가 실행되었는지 간편하게 관리할 수 있습니다.</p>
+        <h3>예약전화 테스트</h3>
+        <p>예약전화가 내 휴대폰에서 정상적으로 실행되는지 미리 테스트해 볼 수 있습니다.</p>
+        <h3>자동 발신 준비 상태 확인</h3>
+        <p>Android에서는 예약한 시각에 전화를 자동으로 걸기 위해 일부 권한과 시스템 설정이 필요할 수 있습니다.</p>
+        <p>TimeCall에서 다음 설정 상태를 한눈에 확인하고 바로 설정할 수 있습니다.</p>
+        <p>• 전화 권한<br>• 정확한 알람<br>• 배터리 최적화 제외<br>• 다른 앱 위에 표시</p>
+        <h3>다양한 언어 지원</h3>
+        <p>TimeCall은 한국어를 포함한 여러 언어를 지원합니다.<br>시간은 모든 지원 언어에서 24시간제로 표시됩니다.</p>
+        <p>TimeCall은 이런 경우에 사용할 수 있습니다.</p>
+        <p>• 특정 날짜와 시각에 전화를 걸어야 할 때<br>• 중요한 전화를 잊지 않도록 미리 예약하고 싶을 때<br>• 정해진 시각에 맞춰 자동 발신이 필요할 때<br>• 자주 거는 번호로 빠르게 전화를 예약하고 싶을 때<br>• 예약전화와 발신 기록을 함께 관리하고 싶을 때</p>
+        <p>원하는 전화번호와 시간을 미리 설정하세요.<br>TimeCall이 예약한 시각에 맞춰 전화를 겁니다.</p>
+        <p>※ 실제 발신 시점은 Android 시스템 상태, 기기 성능, 통신 환경에 따라 달라질 수 있습니다.<br>※ 기기 및 제조사 설정에 따라 예약전화 실행에 필요한 권한 또는 시스템 설정이 요구될 수 있습니다.</p>
+      </div>
+    </section>
+    <section aria-labelledby="language">
+      <h2 id="language">언어</h2>
+      <ul class="langs">
+          <li><a href="/apps/time-call/ko/" hreflang="ko" lang="ko" aria-current="page">한국어</a></li>
+          <li><a href="/apps/time-call/en/" hreflang="en" lang="en">English</a></li>
+          <li><a href="/apps/time-call/ar/" hreflang="ar" lang="ar">العربية</a></li>
+          <li><a href="/apps/time-call/de/" hreflang="de" lang="de">Deutsch</a></li>
+          <li><a href="/apps/time-call/es-419/" hreflang="es-419" lang="es-419">Español (Latinoamérica)</a></li>
+          <li><a href="/apps/time-call/fr/" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="/apps/time-call/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+          <li><a href="/apps/time-call/it/" hreflang="it" lang="it">Italiano</a></li>
+          <li><a href="/apps/time-call/ja/" hreflang="ja" lang="ja">日本語</a></li>
+          <li><a href="/apps/time-call/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="/apps/time-call/ru/" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="/apps/time-call/th/" hreflang="th" lang="th">ไทย</a></li>
+          <li><a href="/apps/time-call/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+          <li><a href="/apps/time-call/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+          <li><a href="/apps/time-call/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div>© 2026 Lail Studio</div>
+      <nav>
+        <a href="/#works">전체 앱 보기</a>
+        <a href="/privacy/timecall/">개인정보처리방침</a>
+        <a href="mailto:lailstudio.app@gmail.com">문의</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

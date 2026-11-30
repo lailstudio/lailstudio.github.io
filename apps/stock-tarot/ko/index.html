@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>주식타로 - 주식사주·타로와 사주 재물운 | Lail Studio</title>
+  <meta name="description" content="오늘의 주식운을 타로 한 장으로! 내 사주를 반영한 맞춤 타로, 투자 흐름과 올해·이번 달 재물운까지.">
+  <link rel="canonical" href="https://lailstudio.lailmoa.com/apps/stock-tarot/ko/">
+  <link rel="alternate" hreflang="ko" href="https://lailstudio.lailmoa.com/apps/stock-tarot/ko/">
+  <link rel="alternate" hreflang="en" href="https://lailstudio.lailmoa.com/apps/stock-tarot/en/">
+  <link rel="alternate" hreflang="de" href="https://lailstudio.lailmoa.com/apps/stock-tarot/de/">
+  <link rel="alternate" hreflang="es-419" href="https://lailstudio.lailmoa.com/apps/stock-tarot/es-419/">
+  <link rel="alternate" hreflang="es" href="https://lailstudio.lailmoa.com/apps/stock-tarot/es/">
+  <link rel="alternate" hreflang="fr" href="https://lailstudio.lailmoa.com/apps/stock-tarot/fr/">
+  <link rel="alternate" hreflang="id" href="https://lailstudio.lailmoa.com/apps/stock-tarot/id/">
+  <link rel="alternate" hreflang="ja" href="https://lailstudio.lailmoa.com/apps/stock-tarot/ja/">
+  <link rel="alternate" hreflang="pt-BR" href="https://lailstudio.lailmoa.com/apps/stock-tarot/pt-br/">
+  <link rel="alternate" hreflang="zh-CN" href="https://lailstudio.lailmoa.com/apps/stock-tarot/zh-cn/">
+  <link rel="alternate" hreflang="zh-TW" href="https://lailstudio.lailmoa.com/apps/stock-tarot/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://lailstudio.lailmoa.com/apps/stock-tarot/ko/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lail Studio">
+  <meta property="og:title" content="주식타로 - 주식사주·타로와 사주 재물운">
+  <meta property="og:description" content="오늘의 주식운을 타로 한 장으로! 내 사주를 반영한 맞춤 타로, 투자 흐름과 올해·이번 달 재물운까지.">
+  <meta property="og:url" content="https://lailstudio.lailmoa.com/apps/stock-tarot/ko/">
+  <meta property="og:image" content="https://lailstudio.lailmoa.com/assets/apps/stock-tarot/feature.jpg">
+  <link rel="icon" href="/assets/apps/stock-tarot/icon-252800f4.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "주식타로 - 주식사주·타로와 사주 재물운",
+  "description": "오늘의 주식운을 타로 한 장으로! 내 사주를 반영한 맞춤 타로, 투자 흐름과 올해·이번 달 재물운까지.",
+  "operatingSystem": "Android",
+  "inLanguage": "ko",
+  "url": "https://lailstudio.lailmoa.com/apps/stock-tarot/ko/",
+  "image": "https://lailstudio.lailmoa.com/assets/apps/stock-tarot/icon-252800f4.webp",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.lailstudio.tarot&hl=ko",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lail Studio",
+    "url": "https://lailstudio.lailmoa.com/"
+  },
+  "screenshot": [
+    "https://lailstudio.lailmoa.com/assets/apps/stock-tarot/shot-5c18a23e.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/stock-tarot/shot-6d149975.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/stock-tarot/shot-755067b7.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/stock-tarot/shot-88c6cf8f.jpg"
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #f7faff; --surface: #ffffff; --navy: #12275a; --blue: #2f8cff;
+      --text: #15264a; --muted: #71809b; --line: #e4ebf5; --max: 1080px;
+      --shadow: 0 12px 35px rgba(30, 63, 113, 0.08), 0 2px 8px rgba(30, 63, 113, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text); line-height: 1.7;
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
+    .header { background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--line); }
+    .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; }
+    .brand img { width: 125px; height: 56px; object-fit: contain; object-position: left center; }
+    .header nav { display: flex; gap: 20px; font-size: 14px; font-weight: 700; color: #32466d; }
+    .header nav a:hover { color: var(--blue); }
+    .hero { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: center; padding-block: 48px 32px; }
+    .hero .icon { width: 120px; height: 120px; border-radius: 26px; box-shadow: var(--shadow); background: #fff; }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -0.03em; color: var(--navy); }
+    .short { margin: 0 0 16px; font-size: 17px; color: #40577e; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: var(--muted); }
+    .play {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+      background: var(--navy); color: #fff; font-weight: 800; font-size: 15px;
+    }
+    .play:hover { background: var(--blue); }
+    .feature-img { width: 100%; height: auto; aspect-ratio: 1024 / 500; object-fit: cover; border-radius: 24px; box-shadow: var(--shadow); background: #edf3fb; }
+    section { padding-block: 28px; }
+    h2 { margin: 0 0 16px; font-size: 22px; color: var(--navy); letter-spacing: -0.02em; }
+    .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+    .shots img {
+      flex: 0 0 auto; width: 220px; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+      border-radius: 16px; border: 1px solid var(--line); background: #fff; scroll-snap-align: start;
+    }
+    .about { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; box-shadow: var(--shadow); }
+    .about h3 { margin: 22px 0 6px; font-size: 17px; color: var(--navy); }
+    .about p { margin: 0 0 12px; color: #2e4470; overflow-wrap: anywhere; }
+    .langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+    .langs a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+    .langs a[aria-current="page"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+    footer { margin-top: 40px; background: #fff; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-block: 28px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-weight: 700; color: #516380; }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 28px); }
+      .hero { grid-template-columns: 1fr; gap: 18px; padding-top: 32px; }
+      .hero .icon { width: 88px; height: 88px; border-radius: 20px; }
+      .shots img { width: 160px; }
+      .about { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 이 파일은 _build/build_pages.py 로 생성됩니다. 직접 고치지 말고 생성기를 수정하세요. -->
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Lail Studio"><img src="/assets/logo.png" alt="Lail Studio" width="125" height="56"></a>
+      <nav>
+        <a href="/#works">전체 앱 보기</a>
+        <a href="mailto:lailstudio.app@gmail.com">문의</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <img class="icon" src="/assets/apps/stock-tarot/icon-252800f4.webp" alt="주식타로 - 주식사주·타로와 사주 재물운" width="120" height="120">
+      <div>
+        <h1>주식타로 - 주식사주·타로와 사주 재물운</h1>
+        <p class="short">오늘의 주식운을 타로 한 장으로! 내 사주를 반영한 맞춤 타로, 투자 흐름과 올해·이번 달 재물운까지.</p>
+        <div class="meta">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.lailstudio.tarot&hl=ko" rel="noopener">▶ Google Play에서 받기</a>
+          
+          <span>Lail Studio · Android</span>
+        </div>
+      </div>
+    </div>
+    <img class="feature-img" src="/assets/apps/stock-tarot/feature.jpg" alt="주식타로 - 주식사주·타로와 사주 재물운" width="1024" height="500">
+    <section aria-labelledby="shots">
+      <h2 id="shots">스크린샷</h2>
+      <div class="shots">
+          <img src="/assets/apps/stock-tarot/shot-5c18a23e.jpg" alt="주식타로 - 주식사주·타로와 사주 재물운 — 스크린샷 1" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/stock-tarot/shot-6d149975.jpg" alt="주식타로 - 주식사주·타로와 사주 재물운 — 스크린샷 2" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/stock-tarot/shot-755067b7.jpg" alt="주식타로 - 주식사주·타로와 사주 재물운 — 스크린샷 3" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/stock-tarot/shot-88c6cf8f.jpg" alt="주식타로 - 주식사주·타로와 사주 재물운 — 스크린샷 4" width="540" height="960" loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section aria-labelledby="about">
+      <h2 id="about">앱 소개</h2>
+      <div class="about">
+        <p>오늘 나의 주식운은 어떤 흐름일까요? 카드 한 장을 뽑고 타로와 사주로 하루의 투자 마음가짐을 살펴보세요.</p>
+        <p>주식타로는 타로와 사주를 함께 즐길 수 있는 운세 앱이에요. 78장의 타로 카드 중 한 장을 뽑으면 유지 기운 · 정리 기운 · 관망 기운 중 하나와 카드의 키워드, 투자에 빗댄 해석을 확인할 수 있어요.</p>
+        <h3>오늘의 타로</h3>
+        <p>카드 한 장으로 오늘의 운세를 가볍게 즐겨 보세요. 카드의 상징과 투자에 빗댄 해석이 기다리고 있어요.</p>
+        <h3>내 투자의 흐름</h3>
+        <p>세 장으로 조금 더 깊이 들여다봐요.<br>• 지금의 투자 흐름 – 지금 내가 서 있는 자리<br>• 놓치고 있는 신호 – 미처 보지 못한 것<br>• 오늘의 대응 태도 – 오늘 어울리는 마음가짐<br>세 장의 카드를 모아 흐름 요약으로 정리해 드려요.</p>
+        <h3>내 사주를 반영한 해석</h3>
+        <p>생년월일을 입력하면 타로 결과에 오늘의 사주 기운(확장 기운 · 관망 기운 · 수비 기운)을 더해 나만의 해석을 보여 드려요.</p>
+        <h3>사주 재물 흐름</h3>
+        <p>• 나의 사주표(시주·일주·월주·연주)와 일간<br>• 나의 투자 성향과 오행 분포<br>• 올해와 이번 달의 재물 흐름<br>• 사주로 보는 오늘의 투자 기운</p>
+        <p>양력·음력(윤달 포함) 생일을 모두 쓸 수 있고, 태어난 시간을 몰라도 괜찮아요. 해외에서 태어났다면 출생지 시간대도 고를 수 있어요.</p>
+        <h3>간편하게 이용해요</h3>
+        <p>• 회원가입·로그인 없음<br>• 생년월일은 내 휴대폰에만 저장돼요<br>• 1909년 클래식 타로 그림과 차분한 밤하늘 테마<br>• 10개 언어 지원</p>
+        <p>주식타로의 타로와 사주 해석은 재미와 참고를 위한 콘텐츠예요. 종목 추천, 주가 예측, 매수·매도 지시, 투자 자문을 하지 않으며 수익을 보장하지 않습니다. 투자 결정과 책임은 사용자에게 있어요.</p>
+      </div>
+    </section>
+    <section aria-labelledby="language">
+      <h2 id="language">언어</h2>
+      <ul class="langs">
+          <li><a href="/apps/stock-tarot/ko/" hreflang="ko" lang="ko" aria-current="page">한국어</a></li>
+          <li><a href="/apps/stock-tarot/en/" hreflang="en" lang="en">English</a></li>
+          <li><a href="/apps/stock-tarot/de/" hreflang="de" lang="de">Deutsch</a></li>
+          <li><a href="/apps/stock-tarot/es-419/" hreflang="es-419" lang="es-419">Español (Latinoamérica)</a></li>
+          <li><a href="/apps/stock-tarot/es/" hreflang="es" lang="es">Español (España)</a></li>
+          <li><a href="/apps/stock-tarot/fr/" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="/apps/stock-tarot/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+          <li><a href="/apps/stock-tarot/ja/" hreflang="ja" lang="ja">日本語</a></li>
+          <li><a href="/apps/stock-tarot/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="/apps/stock-tarot/zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="/apps/stock-tarot/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div>© 2026 Lail Studio</div>
+      <nav>
+        <a href="/#works">전체 앱 보기</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="mailto:lailstudio.app@gmail.com">문의</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

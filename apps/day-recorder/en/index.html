@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice Recorder: All-Day Diary | Lail Studio</title>
+  <meta name="description" content="Leave it on and keep recording all day. Log daily audio, find it by date &amp; time.">
+  <link rel="canonical" href="https://lailstudio.lailmoa.com/apps/day-recorder/en/">
+  <link rel="alternate" hreflang="ko" href="https://lailstudio.lailmoa.com/apps/day-recorder/ko/">
+  <link rel="alternate" hreflang="en" href="https://lailstudio.lailmoa.com/apps/day-recorder/en/">
+  <link rel="alternate" hreflang="de" href="https://lailstudio.lailmoa.com/apps/day-recorder/de/">
+  <link rel="alternate" hreflang="es-419" href="https://lailstudio.lailmoa.com/apps/day-recorder/es-419/">
+  <link rel="alternate" hreflang="fr" href="https://lailstudio.lailmoa.com/apps/day-recorder/fr/">
+  <link rel="alternate" hreflang="hi" href="https://lailstudio.lailmoa.com/apps/day-recorder/hi/">
+  <link rel="alternate" hreflang="id" href="https://lailstudio.lailmoa.com/apps/day-recorder/id/">
+  <link rel="alternate" hreflang="ja" href="https://lailstudio.lailmoa.com/apps/day-recorder/ja/">
+  <link rel="alternate" hreflang="pt-BR" href="https://lailstudio.lailmoa.com/apps/day-recorder/pt-br/">
+  <link rel="alternate" hreflang="th" href="https://lailstudio.lailmoa.com/apps/day-recorder/th/">
+  <link rel="alternate" hreflang="vi" href="https://lailstudio.lailmoa.com/apps/day-recorder/vi/">
+  <link rel="alternate" hreflang="zh-TW" href="https://lailstudio.lailmoa.com/apps/day-recorder/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://lailstudio.lailmoa.com/apps/day-recorder/ko/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lail Studio">
+  <meta property="og:title" content="Voice Recorder: All-Day Diary">
+  <meta property="og:description" content="Leave it on and keep recording all day. Log daily audio, find it by date &amp; time.">
+  <meta property="og:url" content="https://lailstudio.lailmoa.com/apps/day-recorder/en/">
+  <meta property="og:image" content="https://lailstudio.lailmoa.com/assets/apps/day-recorder/feature.jpg">
+  <link rel="icon" href="/assets/apps/day-recorder/icon-5055ea25.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Voice Recorder: All-Day Diary",
+  "description": "Leave it on and keep recording all day. Log daily audio, find it by date & time.",
+  "operatingSystem": "Android",
+  "inLanguage": "en",
+  "url": "https://lailstudio.lailmoa.com/apps/day-recorder/en/",
+  "image": "https://lailstudio.lailmoa.com/assets/apps/day-recorder/icon-5055ea25.webp",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.lailstudio.dayrecorder&hl=en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lail Studio",
+    "url": "https://lailstudio.lailmoa.com/"
+  },
+  "applicationCategory": "UtilitiesApplication",
+  "screenshot": [
+    "https://lailstudio.lailmoa.com/assets/apps/day-recorder/shot-3b86f457.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/day-recorder/shot-1f865d98.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/day-recorder/shot-c594a3f3.jpg"
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #f7faff; --surface: #ffffff; --navy: #12275a; --blue: #2f8cff;
+      --text: #15264a; --muted: #71809b; --line: #e4ebf5; --max: 1080px;
+      --shadow: 0 12px 35px rgba(30, 63, 113, 0.08), 0 2px 8px rgba(30, 63, 113, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text); line-height: 1.7;
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
+    .header { background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--line); }
+    .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; }
+    .brand img { width: 125px; height: 56px; object-fit: contain; object-position: left center; }
+    .header nav { display: flex; gap: 20px; font-size: 14px; font-weight: 700; color: #32466d; }
+    .header nav a:hover { color: var(--blue); }
+    .hero { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: center; padding-block: 48px 32px; }
+    .hero .icon { width: 120px; height: 120px; border-radius: 26px; box-shadow: var(--shadow); background: #fff; }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -0.03em; color: var(--navy); }
+    .short { margin: 0 0 16px; font-size: 17px; color: #40577e; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: var(--muted); }
+    .play {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+      background: var(--navy); color: #fff; font-weight: 800; font-size: 15px;
+    }
+    .play:hover { background: var(--blue); }
+    .feature-img { width: 100%; height: auto; aspect-ratio: 1024 / 500; object-fit: cover; border-radius: 24px; box-shadow: var(--shadow); background: #edf3fb; }
+    section { padding-block: 28px; }
+    h2 { margin: 0 0 16px; font-size: 22px; color: var(--navy); letter-spacing: -0.02em; }
+    .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+    .shots img {
+      flex: 0 0 auto; width: 220px; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+      border-radius: 16px; border: 1px solid var(--line); background: #fff; scroll-snap-align: start;
+    }
+    .about { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; box-shadow: var(--shadow); }
+    .about h3 { margin: 22px 0 6px; font-size: 17px; color: var(--navy); }
+    .about p { margin: 0 0 12px; color: #2e4470; overflow-wrap: anywhere; }
+    .langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+    .langs a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+    .langs a[aria-current="page"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+    footer { margin-top: 40px; background: #fff; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-block: 28px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-weight: 700; color: #516380; }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 28px); }
+      .hero { grid-template-columns: 1fr; gap: 18px; padding-top: 32px; }
+      .hero .icon { width: 88px; height: 88px; border-radius: 20px; }
+      .shots img { width: 160px; }
+      .about { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 이 파일은 _build/build_pages.py 로 생성됩니다. 직접 고치지 말고 생성기를 수정하세요. -->
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Lail Studio"><img src="/assets/logo.png" alt="Lail Studio" width="125" height="56"></a>
+      <nav>
+        <a href="/#works">All apps</a>
+        <a href="mailto:lailstudio.app@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <img class="icon" src="/assets/apps/day-recorder/icon-5055ea25.webp" alt="Voice Recorder: All-Day Diary" width="120" height="120">
+      <div>
+        <h1>Voice Recorder: All-Day Diary</h1>
+        <p class="short">Leave it on and keep recording all day. Log daily audio, find it by date &amp; time.</p>
+        <div class="meta">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.lailstudio.dayrecorder&hl=en" rel="noopener">▶ Get it on Google Play</a>
+          
+          <span>Lail Studio · Android</span>
+        </div>
+      </div>
+    </div>
+    <img class="feature-img" src="/assets/apps/day-recorder/feature.jpg" alt="Voice Recorder: All-Day Diary" width="1024" height="500">
+    <section aria-labelledby="shots">
+      <h2 id="shots">Screenshots</h2>
+      <div class="shots">
+          <img src="/assets/apps/day-recorder/shot-3b86f457.jpg" alt="Voice Recorder: All-Day Diary — Screenshots 1" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/day-recorder/shot-1f865d98.jpg" alt="Voice Recorder: All-Day Diary — Screenshots 2" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/day-recorder/shot-c594a3f3.jpg" alt="Voice Recorder: All-Day Diary — Screenshots 3" width="540" height="960" loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section aria-labelledby="about">
+      <h2 id="about">About this app</h2>
+      <div class="about">
+        <p>Record your day. Replay the moments that matter.</p>
+        <p>Want to keep recording your day, from meetings, lectures, and classes to everyday life?</p>
+        <p>DayRecorder is an always-on voice recorder for logging your daily life. Turn it on once and it keeps recording even when your screen is off or you&#x27;re using other apps.</p>
+        <p>No need to listen to a whole day of audio from the beginning. Find the moment you need using the calendar and daily timeline, then play it back instantly.</p>
+        <p>ALWAYS-ON RECORDING THAT KEEPS GOING<br>• Record audio continuously for hours<br>• Keep recording while your screen is off<br>• Keep recording while you use other apps<br>• If another app or a phone call is using the microphone, that time can&#x27;t be recorded and is marked on the timeline<br>• Pause and resume recordings<br>• Set reminders to resume recording<br>• See when recordings were paused or interrupted</p>
+        <p>Ideal for logging everyday life, as well as meetings, lectures, classes, and studying.</p>
+        <p>FIND ANY MOMENT BY DATE AND TIME<br>Stop searching through hours of recordings.<br>• Browse recordings by date in a calendar<br>• View your recording history on a daily timeline<br>• Tap a specific time to start playback<br>• Bookmark important moments<br>• Skip quiet sections with the Next Sound feature</p>
+        <p>Find and replay the moments you need without listening to everything.</p>
+        <p>EASY AUDIO PLAYBACK<br>• Playback speeds: 1x, 1.5x, and 2x<br>• Skip backward 10 seconds or forward 30 seconds<br>• Jump backward or forward 5 minutes<br>• Start playback from a selected time</p>
+        <p>Review long meetings and lectures more efficiently.</p>
+        <p>SAVE AND SHARE IMPORTANT RECORDINGS<br>Keep the moments that matter.<br>• Select a start and end time to save an audio clip<br>• Saved clips are protected from automatic deletion<br>• Share recordings as M4A audio files<br>• Organize important recording clips in one place</p>
+        <p>SMART STORAGE MANAGEMENT<br>Long recordings shouldn&#x27;t mean complicated storage management.<br>• Approximately 14 MB of storage per recording hour<br>• Automatically remove older recordings when storage is low<br>• Choose a retention period: 7, 15, 30, 60, or 90 days<br>• Check storage usage and deletion history<br>• View estimated remaining recording capacity</p>
+        <p>Record all day, every day, while keeping storage under control.</p>
+        <p>YOUR RECORDINGS STAY ON YOUR PHONE<br>• Audio recordings are stored in the app&#x27;s private storage on your device<br>• Recordings are not uploaded to external servers<br>• A notification is always shown while recording<br>• No account required<br>• Uninstalling the app deletes stored recordings. Share important clips before uninstalling.</p>
+        <p>PERFECT FOR<br>• Anyone who needs an always-on voice recorder<br>• Anyone who wants to keep an audio log of their day<br>• Students recording lectures and classes<br>• Professionals recording meetings<br>• Users who want to find recordings by date and time<br>• Anyone who wants to save important audio moments<br>• People looking for simple recording and storage management</p>
+        <p>Capture the sounds of your day and replay what matters.<br>DayRecorder — Always-on recording, your everyday voice log.</p>
+        <p>IMPORTANT INFORMATION<br>• Requires Android 10 or later<br>• Phone call audio recording is not supported<br>• Contains ads<br>• Recording other people&#x27;s private conversations without their consent is illegal in many places.<br>• Follow applicable recording laws and record only where permitted</p>
+      </div>
+    </section>
+    <section aria-labelledby="language">
+      <h2 id="language">Language</h2>
+      <ul class="langs">
+          <li><a href="/apps/day-recorder/ko/" hreflang="ko" lang="ko">한국어</a></li>
+          <li><a href="/apps/day-recorder/en/" hreflang="en" lang="en" aria-current="page">English</a></li>
+          <li><a href="/apps/day-recorder/de/" hreflang="de" lang="de">Deutsch</a></li>
+          <li><a href="/apps/day-recorder/es-419/" hreflang="es-419" lang="es-419">Español (Latinoamérica)</a></li>
+          <li><a href="/apps/day-recorder/fr/" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="/apps/day-recorder/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+          <li><a href="/apps/day-recorder/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+          <li><a href="/apps/day-recorder/ja/" hreflang="ja" lang="ja">日本語</a></li>
+          <li><a href="/apps/day-recorder/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="/apps/day-recorder/th/" hreflang="th" lang="th">ไทย</a></li>
+          <li><a href="/apps/day-recorder/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+          <li><a href="/apps/day-recorder/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div>© 2026 Lail Studio</div>
+      <nav>
+        <a href="/#works">All apps</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="mailto:lailstudio.app@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

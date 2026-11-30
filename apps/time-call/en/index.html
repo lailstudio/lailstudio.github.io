@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Call Scheduler: Schedule Calls | Lail Studio</title>
+  <meta name="description" content="Auto schedule calls in advance and make them automatically at the time you set.">
+  <link rel="canonical" href="https://lailstudio.lailmoa.com/apps/time-call/en/">
+  <link rel="alternate" hreflang="ko" href="https://lailstudio.lailmoa.com/apps/time-call/ko/">
+  <link rel="alternate" hreflang="en" href="https://lailstudio.lailmoa.com/apps/time-call/en/">
+  <link rel="alternate" hreflang="ar" href="https://lailstudio.lailmoa.com/apps/time-call/ar/">
+  <link rel="alternate" hreflang="de" href="https://lailstudio.lailmoa.com/apps/time-call/de/">
+  <link rel="alternate" hreflang="es-419" href="https://lailstudio.lailmoa.com/apps/time-call/es-419/">
+  <link rel="alternate" hreflang="fr" href="https://lailstudio.lailmoa.com/apps/time-call/fr/">
+  <link rel="alternate" hreflang="id" href="https://lailstudio.lailmoa.com/apps/time-call/id/">
+  <link rel="alternate" hreflang="it" href="https://lailstudio.lailmoa.com/apps/time-call/it/">
+  <link rel="alternate" hreflang="ja" href="https://lailstudio.lailmoa.com/apps/time-call/ja/">
+  <link rel="alternate" hreflang="pt-BR" href="https://lailstudio.lailmoa.com/apps/time-call/pt-br/">
+  <link rel="alternate" hreflang="ru" href="https://lailstudio.lailmoa.com/apps/time-call/ru/">
+  <link rel="alternate" hreflang="th" href="https://lailstudio.lailmoa.com/apps/time-call/th/">
+  <link rel="alternate" hreflang="tr" href="https://lailstudio.lailmoa.com/apps/time-call/tr/">
+  <link rel="alternate" hreflang="vi" href="https://lailstudio.lailmoa.com/apps/time-call/vi/">
+  <link rel="alternate" hreflang="zh-TW" href="https://lailstudio.lailmoa.com/apps/time-call/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://lailstudio.lailmoa.com/apps/time-call/ko/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lail Studio">
+  <meta property="og:title" content="Call Scheduler: Schedule Calls">
+  <meta property="og:description" content="Auto schedule calls in advance and make them automatically at the time you set.">
+  <meta property="og:url" content="https://lailstudio.lailmoa.com/apps/time-call/en/">
+  <meta property="og:image" content="https://lailstudio.lailmoa.com/assets/apps/time-call/feature.jpg">
+  <link rel="icon" href="/assets/apps/time-call/icon-9493393c.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Call Scheduler: Schedule Calls",
+  "description": "Auto schedule calls in advance and make them automatically at the time you set.",
+  "operatingSystem": "Android",
+  "inLanguage": "en",
+  "url": "https://lailstudio.lailmoa.com/apps/time-call/en/",
+  "image": "https://lailstudio.lailmoa.com/assets/apps/time-call/icon-9493393c.webp",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.lailstudio.timecall&hl=en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lail Studio",
+    "url": "https://lailstudio.lailmoa.com/"
+  },
+  "applicationCategory": "UtilitiesApplication",
+  "screenshot": [
+    "https://lailstudio.lailmoa.com/assets/apps/time-call/shot-e3cb926e.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/time-call/shot-aed0ba09.jpg"
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #f7faff; --surface: #ffffff; --navy: #12275a; --blue: #2f8cff;
+      --text: #15264a; --muted: #71809b; --line: #e4ebf5; --max: 1080px;
+      --shadow: 0 12px 35px rgba(30, 63, 113, 0.08), 0 2px 8px rgba(30, 63, 113, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text); line-height: 1.7;
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
+    .header { background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--line); }
+    .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; }
+    .brand img { width: 125px; height: 56px; object-fit: contain; object-position: left center; }
+    .header nav { display: flex; gap: 20px; font-size: 14px; font-weight: 700; color: #32466d; }
+    .header nav a:hover { color: var(--blue); }
+    .hero { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: center; padding-block: 48px 32px; }
+    .hero .icon { width: 120px; height: 120px; border-radius: 26px; box-shadow: var(--shadow); background: #fff; }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -0.03em; color: var(--navy); }
+    .short { margin: 0 0 16px; font-size: 17px; color: #40577e; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: var(--muted); }
+    .play {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+      background: var(--navy); color: #fff; font-weight: 800; font-size: 15px;
+    }
+    .play:hover { background: var(--blue); }
+    .feature-img { width: 100%; height: auto; aspect-ratio: 1024 / 500; object-fit: cover; border-radius: 24px; box-shadow: var(--shadow); background: #edf3fb; }
+    section { padding-block: 28px; }
+    h2 { margin: 0 0 16px; font-size: 22px; color: var(--navy); letter-spacing: -0.02em; }
+    .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+    .shots img {
+      flex: 0 0 auto; width: 220px; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+      border-radius: 16px; border: 1px solid var(--line); background: #fff; scroll-snap-align: start;
+    }
+    .about { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; box-shadow: var(--shadow); }
+    .about h3 { margin: 22px 0 6px; font-size: 17px; color: var(--navy); }
+    .about p { margin: 0 0 12px; color: #2e4470; overflow-wrap: anywhere; }
+    .langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+    .langs a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+    .langs a[aria-current="page"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+    footer { margin-top: 40px; background: #fff; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-block: 28px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-weight: 700; color: #516380; }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 28px); }
+      .hero { grid-template-columns: 1fr; gap: 18px; padding-top: 32px; }
+      .hero .icon { width: 88px; height: 88px; border-radius: 20px; }
+      .shots img { width: 160px; }
+      .about { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 이 파일은 _build/build_pages.py 로 생성됩니다. 직접 고치지 말고 생성기를 수정하세요. -->
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Lail Studio"><img src="/assets/logo.png" alt="Lail Studio" width="125" height="56"></a>
+      <nav>
+        <a href="/#works">All apps</a>
+        <a href="mailto:lailstudio.app@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <img class="icon" src="/assets/apps/time-call/icon-9493393c.webp" alt="Call Scheduler: Schedule Calls" width="120" height="120">
+      <div>
+        <h1>Call Scheduler: Schedule Calls</h1>
+        <p class="short">Auto schedule calls in advance and make them automatically at the time you set.</p>
+        <div class="meta">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.lailstudio.timecall&hl=en" rel="noopener">▶ Get it on Google Play</a>
+          
+          <span>Lail Studio · Android</span>
+        </div>
+      </div>
+    </div>
+    <img class="feature-img" src="/assets/apps/time-call/feature.jpg" alt="Call Scheduler: Schedule Calls" width="1024" height="500">
+    <section aria-labelledby="shots">
+      <h2 id="shots">Screenshots</h2>
+      <div class="shots">
+          <img src="/assets/apps/time-call/shot-e3cb926e.jpg" alt="Call Scheduler: Schedule Calls — Screenshots 1" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/time-call/shot-aed0ba09.jpg" alt="Call Scheduler: Schedule Calls — Screenshots 2" width="540" height="960" loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section aria-labelledby="about">
+      <h2 id="about">About this app</h2>
+      <div class="about">
+        <p>Schedule phone calls in advance and let TimeCall place them automatically at the time you choose.</p>
+        <p>TimeCall is an auto call scheduler that lets you set a phone number, date, and time in advance. When the scheduled time arrives, the app starts the outgoing call for you.</p>
+        <p>Use TimeCall when you need to make an important call at a specific time, want to prepare a call in advance, or need more precise control over when a scheduled call starts.</p>
+        <h3>Schedule calls in advance</h3>
+        <p>Choose a phone number, date, and time to auto schedule a call.<br>Your upcoming calls are kept in one place so you can easily check what is scheduled.</p>
+        <h3>Automatic outgoing calls</h3>
+        <p>At the scheduled time, TimeCall starts the phone call automatically.<br>You do not need to open the app and dial the number manually at the last moment.</p>
+        <h3>Fine-tune call timing</h3>
+        <p>Adjust the call execution timing in 0.1-second increments.</p>
+        <p>This is useful when you need an automatic call to start as close as possible to a specific time.</p>
+        <h3>Quickly reuse recent phone numbers</h3>
+        <p>Select recently used phone numbers when creating another scheduled call.<br>This makes it faster to schedule calls to numbers you use often.</p>
+        <h3>Check scheduled and previous calls</h3>
+        <p>View your current scheduled calls and previous activity so you can easily manage your call schedule.</p>
+        <h3>Check required Android settings</h3>
+        <p>Android devices may require certain permissions or system settings for scheduled calls to run properly.</p>
+        <p>TimeCall helps you check important settings such as:</p>
+        <p>• Phone permission<br>• Exact alarm permission<br>• Battery optimization settings<br>• Display over other apps</p>
+        <p>These settings help Android allow scheduled calls to run at the intended time.</p>
+        <h3>Available in multiple languages</h3>
+        <p>TimeCall supports multiple languages and uses a 24-hour time format across all supported languages.</p>
+        <p>TimeCall is useful when you want to:</p>
+        <p>• Schedule a phone call for a specific date and time<br>• Make an automatic outgoing call at a chosen time<br>• Prepare important calls in advance<br>• Fine-tune the execution time of a scheduled call<br>• Quickly schedule another call to a recent number<br>• Keep track of upcoming and previous scheduled calls</p>
+        <p>Set the number and time in advance, and let TimeCall handle the call when the scheduled time arrives.</p>
+        <p>※ The actual call timing may vary depending on Android system status, device performance, and network conditions.<br>※ Some Android devices may require additional permissions or battery settings for scheduled calls to run properly.</p>
+      </div>
+    </section>
+    <section aria-labelledby="language">
+      <h2 id="language">Language</h2>
+      <ul class="langs">
+          <li><a href="/apps/time-call/ko/" hreflang="ko" lang="ko">한국어</a></li>
+          <li><a href="/apps/time-call/en/" hreflang="en" lang="en" aria-current="page">English</a></li>
+          <li><a href="/apps/time-call/ar/" hreflang="ar" lang="ar">العربية</a></li>
+          <li><a href="/apps/time-call/de/" hreflang="de" lang="de">Deutsch</a></li>
+          <li><a href="/apps/time-call/es-419/" hreflang="es-419" lang="es-419">Español (Latinoamérica)</a></li>
+          <li><a href="/apps/time-call/fr/" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="/apps/time-call/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+          <li><a href="/apps/time-call/it/" hreflang="it" lang="it">Italiano</a></li>
+          <li><a href="/apps/time-call/ja/" hreflang="ja" lang="ja">日本語</a></li>
+          <li><a href="/apps/time-call/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="/apps/time-call/ru/" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="/apps/time-call/th/" hreflang="th" lang="th">ไทย</a></li>
+          <li><a href="/apps/time-call/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+          <li><a href="/apps/time-call/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+          <li><a href="/apps/time-call/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div>© 2026 Lail Studio</div>
+      <nav>
+        <a href="/#works">All apps</a>
+        <a href="/privacy/timecall/">Privacy Policy</a>
+        <a href="mailto:lailstudio.app@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kiosk Practice: Food Ordering | Lail Studio</title>
+  <meta name="description" content="Learn kiosk ordering! Practice cafe and fast-food orders with no real payments.">
+  <link rel="canonical" href="https://lailstudio.lailmoa.com/apps/kiosk-practice/en/">
+  <link rel="alternate" hreflang="ko" href="https://lailstudio.lailmoa.com/apps/kiosk-practice/ko/">
+  <link rel="alternate" hreflang="en" href="https://lailstudio.lailmoa.com/apps/kiosk-practice/en/">
+  <link rel="alternate" hreflang="es-419" href="https://lailstudio.lailmoa.com/apps/kiosk-practice/es-419/">
+  <link rel="alternate" hreflang="ja" href="https://lailstudio.lailmoa.com/apps/kiosk-practice/ja/">
+  <link rel="alternate" hreflang="vi" href="https://lailstudio.lailmoa.com/apps/kiosk-practice/vi/">
+  <link rel="alternate" hreflang="zh-TW" href="https://lailstudio.lailmoa.com/apps/kiosk-practice/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://lailstudio.lailmoa.com/apps/kiosk-practice/ko/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lail Studio">
+  <meta property="og:title" content="Kiosk Practice: Food Ordering">
+  <meta property="og:description" content="Learn kiosk ordering! Practice cafe and fast-food orders with no real payments.">
+  <meta property="og:url" content="https://lailstudio.lailmoa.com/apps/kiosk-practice/en/">
+  <meta property="og:image" content="https://lailstudio.lailmoa.com/assets/apps/kiosk-practice/feature.jpg">
+  <link rel="icon" href="/assets/apps/kiosk-practice/icon-73be25cf.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Kiosk Practice: Food Ordering",
+  "description": "Learn kiosk ordering! Practice cafe and fast-food orders with no real payments.",
+  "operatingSystem": "Android",
+  "inLanguage": "en",
+  "url": "https://lailstudio.lailmoa.com/apps/kiosk-practice/en/",
+  "image": "https://lailstudio.lailmoa.com/assets/apps/kiosk-practice/icon-73be25cf.webp",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.miri.miri_kiosk&hl=en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lail Studio",
+    "url": "https://lailstudio.lailmoa.com/"
+  },
+  "applicationCategory": "EducationalApplication",
+  "screenshot": [
+    "https://lailstudio.lailmoa.com/assets/apps/kiosk-practice/shot-2da9da1a.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/kiosk-practice/shot-707f7c6d.jpg",
+    "https://lailstudio.lailmoa.com/assets/apps/kiosk-practice/shot-6ea718bd.jpg"
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #f7faff; --surface: #ffffff; --navy: #12275a; --blue: #2f8cff;
+      --text: #15264a; --muted: #71809b; --line: #e4ebf5; --max: 1080px;
+      --shadow: 0 12px 35px rgba(30, 63, 113, 0.08), 0 2px 8px rgba(30, 63, 113, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text); line-height: 1.7;
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
+    .header { background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--line); }
+    .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; }
+    .brand img { width: 125px; height: 56px; object-fit: contain; object-position: left center; }
+    .header nav { display: flex; gap: 20px; font-size: 14px; font-weight: 700; color: #32466d; }
+    .header nav a:hover { color: var(--blue); }
+    .hero { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: center; padding-block: 48px 32px; }
+    .hero .icon { width: 120px; height: 120px; border-radius: 26px; box-shadow: var(--shadow); background: #fff; }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -0.03em; color: var(--navy); }
+    .short { margin: 0 0 16px; font-size: 17px; color: #40577e; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: var(--muted); }
+    .play {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+      background: var(--navy); color: #fff; font-weight: 800; font-size: 15px;
+    }
+    .play:hover { background: var(--blue); }
+    .feature-img { width: 100%; height: auto; aspect-ratio: 1024 / 500; object-fit: cover; border-radius: 24px; box-shadow: var(--shadow); background: #edf3fb; }
+    section { padding-block: 28px; }
+    h2 { margin: 0 0 16px; font-size: 22px; color: var(--navy); letter-spacing: -0.02em; }
+    .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+    .shots img {
+      flex: 0 0 auto; width: 220px; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+      border-radius: 16px; border: 1px solid var(--line); background: #fff; scroll-snap-align: start;
+    }
+    .about { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; box-shadow: var(--shadow); }
+    .about h3 { margin: 22px 0 6px; font-size: 17px; color: var(--navy); }
+    .about p { margin: 0 0 12px; color: #2e4470; overflow-wrap: anywhere; }
+    .langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+    .langs a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+    .langs a[aria-current="page"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+    footer { margin-top: 40px; background: #fff; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-block: 28px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-weight: 700; color: #516380; }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 28px); }
+      .hero { grid-template-columns: 1fr; gap: 18px; padding-top: 32px; }
+      .hero .icon { width: 88px; height: 88px; border-radius: 20px; }
+      .shots img { width: 160px; }
+      .about { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 이 파일은 _build/build_pages.py 로 생성됩니다. 직접 고치지 말고 생성기를 수정하세요. -->
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Lail Studio"><img src="/assets/logo.png" alt="Lail Studio" width="125" height="56"></a>
+      <nav>
+        <a href="/#works">All apps</a>
+        <a href="mailto:lailstudio.app@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <img class="icon" src="/assets/apps/kiosk-practice/icon-73be25cf.webp" alt="Kiosk Practice: Food Ordering" width="120" height="120">
+      <div>
+        <h1>Kiosk Practice: Food Ordering</h1>
+        <p class="short">Learn kiosk ordering! Practice cafe and fast-food orders with no real payments.</p>
+        <div class="meta">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.miri.miri_kiosk&hl=en" rel="noopener">▶ Get it on Google Play</a>
+          
+          <span>Lail Studio · Android</span>
+        </div>
+      </div>
+    </div>
+    <img class="feature-img" src="/assets/apps/kiosk-practice/feature.jpg" alt="Kiosk Practice: Food Ordering" width="1024" height="500">
+    <section aria-labelledby="shots">
+      <h2 id="shots">Screenshots</h2>
+      <div class="shots">
+          <img src="/assets/apps/kiosk-practice/shot-2da9da1a.jpg" alt="Kiosk Practice: Food Ordering — Screenshots 1" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/kiosk-practice/shot-707f7c6d.jpg" alt="Kiosk Practice: Food Ordering — Screenshots 2" width="540" height="960" loading="lazy" decoding="async">
+          <img src="/assets/apps/kiosk-practice/shot-6ea718bd.jpg" alt="Kiosk Practice: Food Ordering — Screenshots 3" width="540" height="960" loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section aria-labelledby="about">
+      <h2 id="about">About this app</h2>
+      <div class="about">
+        <p>New to self-service kiosks? Not sure how to order food or drinks using a touchscreen?</p>
+        <p>MIRI is a kiosk ordering practice app that helps you learn how to use a self-service kiosk before visiting a real cafe or fast-food restaurant.</p>
+        <p>Practice selecting menu items, customizing your order, and completing the checkout process in a simulated environment.</p>
+        <p>No real payments. No pressure. Just practice.</p>
+        <h3>PRACTICE CAFE AND FAST-FOOD ORDERING</h3>
+        <p>Learn how to order food and drinks using a simulated touchscreen kiosk.</p>
+        <p>• Practice ordering drinks at a cafe<br>• Practice ordering burgers and fast food<br>• Browse menus and select items<br>• Choose options and customize your order<br>• Add items to your cart<br>• Review and change your order<br>• Practice the checkout process<br>• Complete a simulated order</p>
+        <h3>LEARN HOW TO USE A SELF-SERVICE KIOSK</h3>
+        <p>Never used a self-service ordering kiosk before?</p>
+        <p>MIRI helps you understand the ordering process through hands-on practice.</p>
+        <p>Follow these simple steps:</p>
+        <p>1. Browse the menu and choose an item.<br>2. Select available sizes and options.<br>3. Review your order in the cart.<br>4. Practice the checkout process.<br>5. Complete your simulated order.</p>
+        <p>Repeat the process as many times as you need.</p>
+        <h3>PRACTICE WITHOUT REAL PAYMENTS</h3>
+        <p>Ordering at a real kiosk can feel stressful, especially when other people are waiting behind you.</p>
+        <p>With MIRI, you can practice at your own pace without worrying about mistakes.</p>
+        <p>• No actual food or drink orders<br>• No real payments<br>• No pressure from waiting customers<br>• Repeat the ordering process whenever you want</p>
+        <p>Build confidence before using a real self-service kiosk.</p>
+        <h3>HELPFUL FOR FIRST-TIME KIOSK USERS</h3>
+        <p>MIRI is designed for anyone who wants to become more comfortable with touchscreen ordering.</p>
+        <p>It can be especially helpful for:</p>
+        <p>• First-time kiosk users<br>• Seniors and older adults learning digital ordering<br>• People unfamiliar with self-service machines<br>• Anyone who wants to practice cafe or fast-food ordering<br>• Learners developing everyday digital skills</p>
+        <h3>CAFE AND FAST-FOOD KIOSK SIMULATION</h3>
+        <p>Explore different ordering situations through interactive practice.</p>
+        <p>Cafe ordering practice:<br>Choose drinks, select available options, and complete a simulated cafe order.</p>
+        <p>Fast-food ordering practice:<br>Select burgers, customize your order, and follow the ordering process from start to finish.</p>
+        <h3>PRACTICE AS OFTEN AS YOU NEED</h3>
+        <p>Learning how to use a kiosk becomes easier with practice.</p>
+        <p>MIRI focuses on helping you understand the steps of self-service ordering through simple, repeatable experiences.</p>
+        <p>Practice before visiting a cafe or fast-food restaurant, and become more confident using touchscreen ordering kiosks.</p>
+        <p>MIRI — Practice first. Order with confidence.</p>
+      </div>
+    </section>
+    <section aria-labelledby="language">
+      <h2 id="language">Language</h2>
+      <ul class="langs">
+          <li><a href="/apps/kiosk-practice/ko/" hreflang="ko" lang="ko">한국어</a></li>
+          <li><a href="/apps/kiosk-practice/en/" hreflang="en" lang="en" aria-current="page">English</a></li>
+          <li><a href="/apps/kiosk-practice/es-419/" hreflang="es-419" lang="es-419">Español (Latinoamérica)</a></li>
+          <li><a href="/apps/kiosk-practice/ja/" hreflang="ja" lang="ja">日本語</a></li>
+          <li><a href="/apps/kiosk-practice/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+          <li><a href="/apps/kiosk-practice/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div>© 2026 Lail Studio</div>
+      <nav>
+        <a href="/#works">All apps</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="mailto:lailstudio.app@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
