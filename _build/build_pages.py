@@ -19,6 +19,14 @@ import shutil
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(ROOT)
 BASE = "https://lailstudio.lailmoa.com"
+# Google Analytics 4 (속성: Lail Studio 홈페이지)
+GA_TAG = """  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VTL7SGJW0V"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VTL7SGJW0V');
+  </script>"""
 
 
 def load(name):
@@ -244,6 +252,7 @@ def build_page(slug, code):
 <html lang="{lang}"{dir_attr}>
 <head>
   <meta charset="utf-8">
+{GA_TAG}
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{e(d["name"])} | Lail Studio</title>
   <meta name="description" content="{e(d["short"])}">
