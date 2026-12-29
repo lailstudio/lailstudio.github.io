@@ -81,6 +81,11 @@ KEYS = ("native", "play", "shots", "about", "all", "privacy", "contact", "langua
 
 PRIVACY = {"time-call": "/privacy/timecall/", "gugu-rush": "/gugu-rush/privacy.html"}
 
+# Google Play 교사 추천(Teacher Approved) 승인 앱. 구글 로고는 쓰지 않고 글자로만 표시한다
+TEACHER_APPROVED = {
+    "time-rush": {"ko-KR": "Google Play 교사 추천 앱", "en-US": "Teacher Approved on Google Play"},
+}
+
 # Play 카테고리 → schema.org applicationCategory
 CATEGORY = {"EDUCATION": "EducationalApplication", "TOOLS": "UtilitiesApplication",
             "PRODUCTIVITY": "BusinessApplication", "FINANCE": "FinanceApplication",
@@ -167,6 +172,7 @@ CSS = """
     .hero .icon { width: 120px; height: 120px; border-radius: 26px; box-shadow: var(--shadow); background: #fff; }
     h1 { margin: 0 0 8px; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -0.03em; color: var(--navy); }
     .short { margin: 0 0 16px; font-size: 17px; color: #40577e; }
+    .award { display: inline-block; margin: 0 0 16px; padding: 6px 14px; border-radius: 999px; background: #e6f6ec; color: #146c3a; font-size: 14px; font-weight: 800; }
     .meta { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: var(--muted); }
     .play {
       display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
@@ -209,7 +215,7 @@ def build_page(slug, code):
     alternates = "\n".join(
         f'  <link rel="alternate" hreflang="{LANGS[c]["lang"]}" href="{BASE}{page_url(slug, c)}">' for c in a["langs"]
     ) + f'\n  <link rel="alternate" hreflang="x-default" href="{BASE}{page_url(slug, default_lang(slug))}">'
-    feature = IMAGES.get((load_features().get(slug) or "").split("=")[0])
+    feature = feature_image(slug, code)
     og_image = BASE + (feature or img(d["icon"]))
     ld = {
         "@context": "https://schema.org",
@@ -234,8 +240,12 @@ def build_page(slug, code):
     if "aggregateRating" in ld:
         r = ld["aggregateRating"]
         rating = f'<span>★ {r["ratingValue"]} ({r["ratingCount"]:,})</span>'
+    award = TEACHER_APPROVED.get(slug, {}).get(code, "")
+    award_html = f'<p class="award">✓ {e(award)}</p>' if award else ""
+    if award:
+        ld["award"] = award
     shots = "\n          ".join(
-        f'<img src="{img(s)}" alt="{e(d["name"])} — {e(t["shots"])} {i + 1}" width="540" height="960" loading="lazy" decoding="async">'
+        f'<img src="{img(s)}" alt="{e(d["name"])} — {e(t["shots"])} {i + 1}" width="440" height="782" loading="lazy" decoding="async">'
         for i, s in enumerate(d["screenshots"])
     )
     langs = "\n          ".join(
@@ -287,6 +297,7 @@ def build_page(slug, code):
       <div>
         <h1>{e(d["name"])}</h1>
         <p class="short">{e(d["short"])}</p>
+        {award_html}
         <div class="meta">
           <a class="play" href="{play_link(slug, code)}" rel="noopener">▶ {e(t["play"])}</a>
           {rating}
@@ -339,6 +350,14 @@ def load_features():
     return _features
 
 
+def feature_image(slug, code):
+    """대표 이미지 경로. 값이 dict 면 언어별 사이트 경로(없으면 default), 문자열이면 원본 주소."""
+    v = load_features().get(slug)
+    if isinstance(v, dict):
+        return v.get(code) or v["default"]
+    return IMAGES.get((v or "").split("=")[0])
+
+
 def build_redirect(slug):
     target = page_url(slug, default_lang(slug))
     links = "\n".join(
@@ -370,7 +389,7 @@ def home_cards():
         d = STORE[slug][code]
         title = item.get("title") or d["name"]
         desc = item.get("desc") or d["short"]
-        image = item.get("image") or IMAGES[load_features()[slug].split("=")[0]]
+        image = item.get("image") or feature_image(slug, code)
         href = f"/apps/{slug}/"
         cards.append(f"""        <article class="card">
           <div class="feature">

@@ -21,5 +21,57 @@
  "work-log": "https://lh3.googleusercontent.com/N2EH2VQ6Pl1h4HWLfZWB0HhHtcRMuPqNruwD8HF9dI8yAZbA93g7UkZok-xvSs5hPyHcxguniubDAzQgG0_rjg",
  "time-call": "https://lh3.googleusercontent.com/ZDUObIKfPJnEf60Ep8fH_6LBge36IIpIrIuRdSrcbJbJKF_caFSdLU1HpB8LCPLR9INPkAOIwlyr87jDhowQqA",
  "space-merge-defense": "https://lh3.googleusercontent.com/kIoK0AGtswseabv_BtsG7i-0BUlizQdRinb8e3R2OzPPDD-slbOej39zoXmqvb3uMstDd23inptwq_prlBfwKg",
- "doppel-rush": "https://lh3.googleusercontent.com/MoG6WPd--xY5qAp2US5vOeKlKoB1zWATS4rxeUzdaToi_R-ggIyPP-hSHmO-egXqCyul8NkhudmWU-kGaEO7"
+ "doppel-rush": "https://lh3.googleusercontent.com/MoG6WPd--xY5qAp2US5vOeKlKoB1zWATS4rxeUzdaToi_R-ggIyPP-hSHmO-egXqCyul8NkhudmWU-kGaEO7",
+ "spin-gate": {
+  "ko-KR": "/assets/apps/spin-gate/feature-ko.jpg",
+  "default": "/assets/apps/spin-gate/feature-en.jpg"
+ },
+ "compass-lock": {
+  "ko-KR": "/assets/apps/compass-lock/feature-ko.jpg",
+  "default": "/assets/apps/compass-lock/feature-en.jpg"
+ },
+ "squishy-lock": {
+  "ko-KR": "/assets/apps/squishy-lock/feature-ko.jpg",
+  "default": "/assets/apps/squishy-lock/feature-en.jpg"
+ },
+ "draw-music": {
+  "ko-KR": "/assets/apps/draw-music/feature-ko.jpg",
+  "default": "/assets/apps/draw-music/feature-en.jpg"
+ },
+ "number-pop": {
+  "ko-KR": "/assets/apps/number-pop/feature-ko.jpg",
+  "default": "/assets/apps/number-pop/feature-en.jpg"
+ },
+ "fire-smash": {
+  "ko-KR": "/assets/apps/fire-smash/feature-ko.jpg",
+  "default": "/assets/apps/fire-smash/feature-en.jpg"
+ },
+ "donut-sort": {
+  "ko-KR": "/assets/apps/donut-sort/feature-ko.jpg",
+  "default": "/assets/apps/donut-sort/feature-en.jpg"
+ },
+ "arrow-cube": {
+  "ko-KR": "/assets/apps/arrow-cube/feature-ko.jpg",
+  "default": "/assets/apps/arrow-cube/feature-en.jpg"
+ },
+ "quotes-lock": {
+  "ko-KR": "/assets/apps/quotes-lock/feature-ko.jpg",
+  "default": "/assets/apps/quotes-lock/feature-en.jpg"
+ },
+ "spanish-lock": {
+  "ko-KR": "/assets/apps/spanish-lock/feature-ko.jpg",
+  "default": "/assets/apps/spanish-lock/feature-en.jpg"
+ },
+ "chinese-lock": {
+  "ko-KR": "/assets/apps/chinese-lock/feature-ko.jpg",
+  "default": "/assets/apps/chinese-lock/feature-en.jpg"
+ },
+ "bible-words": {
+  "ko-KR": "/assets/apps/bible-words/feature-ko.jpg",
+  "default": "/assets/apps/bible-words/feature-en.jpg"
+ },
+ "holy-bible": {
+  "ko-KR": "/assets/apps/holy-bible/feature-ko.jpg",
+  "default": "/assets/apps/holy-bible/feature-en.jpg"
+ }
 }

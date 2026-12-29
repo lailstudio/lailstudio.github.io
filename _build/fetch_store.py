@@ -19,6 +19,7 @@ import urllib.request
 ROOT = os.path.dirname(os.path.abspath(__file__))
 APPS = json.load(open(os.path.join(ROOT, "apps.json"), encoding="utf-8"))
 LANGS = json.load(open(os.path.join(ROOT, "langs.json"), encoding="utf-8"))
+MAX_SHOTS = 4  # 언어마다 앞 4장만 (앱 36개 기준 전체 이미지 약 100MB)
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"
 
 
@@ -54,9 +55,8 @@ def parse(s):
         full = re.sub(r"<br\s*/?>", "\n", m.group(1))
         full = html.unescape(re.sub(r"<[^>]+>", "", full)).strip()
     shots = []
-    for tag in re.findall(r"<img[^>]*>", s):
-        if "data-screenshot-index" not in tag:
-            continue
+    # Play 가 data-screenshot-index 를 img 가 아니라 바깥 button 에 붙이기도 한다 (2026-12 부터)
+    for tag in re.findall(r"<button[^>]*data-screenshot-index[^>]*>\s*<img[^>]*>|<img[^>]*data-screenshot-index[^>]*>", s):
         src = re.search(r'src="(https://play-lh\.googleusercontent\.com/[A-Za-z0-9_\-/]+)', tag)
         if src and src.group(1) not in shots:
             shots.append(src.group(1))
@@ -71,13 +71,21 @@ def parse(s):
         "icon": app.get("image"),
         "rating": rating.get("ratingValue"),
         "ratingCount": rating.get("ratingCount"),
-        "screenshots": shots,
+        "screenshots": shots[:MAX_SHOTS],
     }
 
 
 def job(slug, lang):
     pkg = APPS[slug]["package"]
-    return slug, lang, parse(fetch(pkg, LANGS[lang]["hl"]))
+    hl = LANGS[lang]["hl"]
+    # Play 가 같은 계열 언어(zh-CN/zh-TW, es/es-419, pt-BR/pt-PT)를 가끔 바꿔 준다 → 5번 받아 최빈값
+    tries = 5 if lang[:2] in ("zh", "es", "pt") else 1
+    got = [parse(fetch(pkg, hl)) for _ in range(tries)]
+    keys = [(g["name"], g["short"], g["full"]) for g in got]
+    best = max(keys, key=keys.count)
+    if keys.count(best) < tries:
+        print(f"언어 섞임 {slug} {lang}: {keys.count(best)}/{tries}")
+    return slug, lang, got[keys.index(best)]
 
 
 def main():
@@ -85,7 +93,7 @@ def main():
     override = json.load(open(override_path, encoding="utf-8")) if os.path.exists(override_path) else {}
     tasks = [(slug, lang) for slug, a in APPS.items() if slug not in override for lang in a["langs"]]
     out = {}
-    with cf.ThreadPoolExecutor(6) as ex:
+    with cf.ThreadPoolExecutor(10) as ex:
         for slug, lang, data in ex.map(lambda t: job(*t), tasks):
             out.setdefault(slug, {})[lang] = data
     for slug, data in override.items():
