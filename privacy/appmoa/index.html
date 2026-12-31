@@ -705,7 +705,7 @@
       </p>
 
       <div class="effective-date">
-        시행일: 2026년 11월 12일
+        시행일: 2026년 12월 31일
       </div>
 
     </section>
@@ -865,6 +865,16 @@
           </ul>
 
           <p>
+            여러 Google 계정을 추가하면 계정별 이메일 주소와 조회 결과를 기기에 따로 저장합니다.
+            다른 계정으로 전환해도 이전 계정의 정보는 로그아웃하거나 목록에서 지울 때까지 남아 있습니다.
+          </p>
+
+          <p>
+            출시된 앱의 등록일과 업데이트일을 표시하기 위해 Google Play의 공개 스토어 페이지를 조회하고,
+            그 날짜를 기기에 저장합니다. 이때 Google 계정 정보는 보내지 않습니다.
+          </p>
+
+          <p>
             Google 로그인 인증 토큰은 Google Play 서비스가 관리하며,
             AppMoa는 이를 기기 메모리에서만 사용하고 파일로 저장하지 않습니다.
             AppMoa의 데이터는 Android 기기 백업 및 기기 간 이전 대상에서 제외됩니다.
@@ -895,7 +905,7 @@
             <li><strong>백업·이전 제외:</strong> AppMoa의 데이터는 Android 클라우드 백업과 기기 간 이전 대상에서 제외되어 기기 밖으로 복사되지 않습니다.</li>
             <li><strong>최소 권한·읽기 전용:</strong> AppMoa는 기능에 필요한 범위만 요청하며, 모두 조회용으로만 사용합니다.</li>
             <li><strong>광고 SDK와 분리:</strong> Google 사용자 데이터는 광고 SDK에 전달되지 않습니다.</li>
-            <li><strong>즉시 삭제:</strong> 로그아웃하면 접근 권한이 철회되고 기기에 저장된 데이터가 삭제됩니다.</li>
+            <li><strong>즉시 삭제:</strong> 로그아웃하면 현재 계정의 접근 권한이 철회되고 기기에 저장된 그 계정의 데이터가 삭제됩니다.</li>
           </ul>
 
         </section>
@@ -964,7 +974,7 @@
           </h2>
 
           <ul>
-            <li>앱 메뉴에서 로그아웃하면 AppMoa에 부여한 Google 계정 접근 권한이 철회되고, 기기에 저장된 계정 정보와 대시보드 데이터가 삭제됩니다.</li>
+            <li>앱 메뉴에서 로그아웃하면 현재 계정이 AppMoa에 부여한 접근 권한이 철회되고, 기기에 저장된 그 계정의 정보와 대시보드 데이터가 삭제됩니다. 추가한 다른 계정의 데이터는 남으며, 계정마다 로그아웃하거나 앱을 삭제하면 지워집니다.</li>
             <li>앱을 삭제하거나 기기 설정에서 앱 데이터를 삭제해도 기기에 저장된 정보가 모두 삭제됩니다.</li>
             <li>
               Google 계정의
@@ -1107,7 +1117,7 @@
 
           <strong>AppMoa Privacy Policy (English)</strong><br>
 
-          Effective date: November 12, 2026.
+          Effective date: December 31, 2026.
           This policy explains how AppMoa, an Android app by Lail Studio,
           accesses, uses, stores, and shares Google user data.
 
@@ -1228,6 +1238,18 @@
             AppMoa data is excluded from Android device backup and device-to-device transfer.
           </p>
 
+          <p>
+            If you add more than one Google account, each account's email address and dashboard data
+            are stored separately on the device. Switching accounts keeps the other accounts' data
+            until you sign out of them or remove them from the list.
+          </p>
+
+          <p>
+            To show the release and last-updated dates of published apps, AppMoa reads their public
+            Google Play store pages and stores those dates on the device.
+            No Google account information is sent with these requests.
+          </p>
+
         </section>
 
 
@@ -1250,7 +1272,7 @@
             <li><strong>Excluded from backup and transfer:</strong> AppMoa data is excluded from Android cloud backup and device-to-device transfer, so it is not copied off the device.</li>
             <li><strong>Minimum, read-only scopes:</strong> AppMoa requests only the scopes needed for its features and uses them for reading only.</li>
             <li><strong>Separated from ads:</strong> Google user data is never passed to the ad SDK.</li>
-            <li><strong>Immediate deletion:</strong> Signing out revokes access and deletes the stored data from the device.</li>
+            <li><strong>Immediate deletion:</strong> Signing out revokes access for the current account and deletes that account's stored data from the device.</li>
           </ul>
 
         </section>
@@ -1302,7 +1324,7 @@
           </h2>
 
           <ul>
-            <li>Signing out from the app menu revokes AppMoa's access to the Google account and deletes the stored account information and dashboard data from the device.</li>
+            <li>Signing out from the app menu revokes AppMoa's access to the current Google account and deletes that account's information and dashboard data from the device. Data for other accounts you added remains until you sign out of each one or uninstall the app.</li>
             <li>Uninstalling the app or clearing its data in device settings deletes all data stored by AppMoa.</li>
             <li>Users can also revoke access at any time from <a class="inline-link" href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account &gt; Third-party apps &amp; services</a>.</li>
           </ul>
